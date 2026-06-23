@@ -1,0 +1,140 @@
+shipment_id,sample_id,destination_lab,courier,airway_bill,shipped_datetime,received_datetime,transit_days,temperature_min_c,temperature_max_c,cold_chain_flag,shipment_status
+SHIP-00002,S-2025-0002,Central Immunology Lab,WorldCourier,AWB53019756,2025-10-29 18:14:18.492346,2025-11-02 18:14:18.492346,4.0,-80.6,-51.9,Within range,Delivered
+SHIP-00004,S-2025-0004,Genomics Partner Lab,DHL Medical Express,AWB88030503,2025-07-07 22:22:40.192518,2025-07-08 22:22:40.192518,1.0,-78.3,-65.7,Within range,Delivered
+SHIP-00005,S-2025-0005,Central Immunology Lab,WorldCourier,AWB23143522,2025-04-26 01:11:22.209616,2025-04-29 01:11:22.209616,3.0,-77.1,-57.5,Within range,Delivered
+SHIP-00006,S-2025-0006,External Biomarker CRO,BlueDart Cold Chain,AWB35948670,2025-07-05 23:45:37.373046,2025-07-08 23:45:37.373046,3.0,-78.6,-71.8,Within range,Delivered
+SHIP-00007,S-2025-0007,External Biomarker CRO,WorldCourier,AWB58336501,2026-01-09 14:09:07.525598,2026-01-11 14:09:07.525598,2.0,-75.8,-64.3,Within range,Delivered
+SHIP-00010,S-2025-0010,External Biomarker CRO,BlueDart Cold Chain,AWB93541477,2025-07-05 13:20:47.922454,2025-07-08 13:20:47.922454,3.0,-77.8,-70.4,Within range,Delivered
+SHIP-00011,S-2025-0011,Central Immunology Lab,DHL Medical Express,AWB86717469,2025-03-01 01:51:45.046086,2025-03-03 01:51:45.046086,2.0,-75.9,-52.2,Within range,Delivered
+SHIP-00012,S-2025-0012,Genomics Partner Lab,BlueDart Cold Chain,AWB11169401,2025-07-04 23:46:13.122094,2025-07-08 23:46:13.122094,4.0,-79.6,-63.4,Within range,Delivered
+SHIP-00013,S-2025-0013,Genomics Partner Lab,BlueDart Cold Chain,AWB36569571,2025-12-10 23:43:23.749147,2025-12-14 23:43:23.749147,4.0,-76.9,-72.4,Within range,Delivered
+SHIP-00018,S-2025-0018,Genomics Partner Lab,BlueDart Cold Chain,AWB49541505,2025-02-03 13:40:43.059719,2025-02-04 13:40:43.059719,1.0,-79.1,-76.2,Within range,Delivered
+SHIP-00019,S-2025-0019,Central Immunology Lab,BlueDart Cold Chain,AWB95156388,2025-02-18 08:55:11.653877,2025-02-23 08:55:11.653877,5.0,-75.3,-70.5,Within range,Delivered
+SHIP-00021,S-2025-0021,Genomics Partner Lab,BlueDart Cold Chain,AWB20335120,2025-05-20 15:18:37.318729,2025-05-21 15:18:37.318729,1.0,-75.2,-59.2,Within range,Delivered
+SHIP-00023,S-2025-0023,External Biomarker CRO,WorldCourier,AWB19129154,2025-06-17 15:16:58.723654,2025-06-22 15:16:58.723654,5.0,-77.3,-0.4,Excursion,Received - temperature review
+SHIP-00024,S-2025-0024,Central Immunology Lab,DHL Medical Express,AWB85611512,2025-07-05 14:01:55.977406,,,-83.5,-14.5,Excursion,In transit
+SHIP-00025,S-2025-0025,Genomics Partner Lab,DHL Medical Express,AWB26990100,2025-09-12 23:44:57.760329,2025-09-15 23:44:57.760329,3.0,-82.7,-66.8,Within range,Delivered
+SHIP-00027,S-2025-0027,External Biomarker CRO,DHL Medical Express,AWB47475573,2025-03-16 12:27:16.823657,2025-03-20 12:27:16.823657,4.0,-79.7,-70.0,Within range,Delivered
+SHIP-00028,S-2025-0028,Central Immunology Lab,WorldCourier,AWB19473183,2025-02-18 13:44:37.526326,2025-02-23 13:44:37.526326,5.0,-76.1,-26.8,Excursion,Received - temperature review
+SHIP-00029,S-2025-0029,Central Immunology Lab,BlueDart Cold Chain,AWB65815243,2025-12-05 03:04:07.293311,2025-12-09 03:04:07.293311,4.0,-82.1,-58.9,Within range,Delivered
+SHIP-00030,S-2025-0030,Genomics Partner Lab,DHL Medical Express,AWB54240918,2025-02-02 02:46:06.524605,2025-02-05 02:46:06.524605,3.0,-72.3,-65.4,Within range,Delivered
+SHIP-00031,S-2025-0031,Central Immunology Lab,WorldCourier,AWB17642448,2025-09-19 12:47:04.912831,2025-09-20 12:47:04.912831,1.0,-81.7,-66.4,Within range,Delivered
+SHIP-00032,S-2025-0032,Genomics Partner Lab,BlueDart Cold Chain,AWB15569692,2025-08-09 15:37:05.105648,,,-72.0,-73.5,Within range,In transit
+SHIP-00034,S-2025-0034,Central Immunology Lab,WorldCourier,AWB18721617,2025-07-29 01:24:54.339273,2025-08-02 01:24:54.339273,4.0,-74.4,-74.1,Within range,Delivered
+SHIP-00035,S-2025-0035,Genomics Partner Lab,BlueDart Cold Chain,AWB11121909,2025-09-01 00:13:14.551941,2025-09-03 00:13:14.551941,2.0,-76.7,-71.9,Within range,Delivered
+SHIP-00039,S-2025-0039,Central Immunology Lab,DHL Medical Express,AWB72390930,2025-06-13 08:46:45.329438,2025-06-18 08:46:45.329438,5.0,-83.6,-59.2,Within range,Delivered
+SHIP-00040,S-2025-0040,External Biomarker CRO,DHL Medical Express,AWB43001880,2025-12-08 18:26:12.632015,2025-12-11 18:26:12.632015,3.0,-79.3,-65.2,Within range,Delivered
+SHIP-00041,S-2025-0041,External Biomarker CRO,WorldCourier,AWB50606461,2025-04-26 11:50:34.981883,2025-04-28 11:50:34.981883,2.0,-76.4,-85.2,Within range,Delivered
+SHIP-00042,S-2025-0042,External Biomarker CRO,DHL Medical Express,AWB63066236,2025-07-31 03:57:34.301222,2025-08-01 03:57:34.301222,1.0,-78.7,-68.6,Within range,Delivered
+SHIP-00044,S-2025-0044,Genomics Partner Lab,DHL Medical Express,AWB60780839,2025-05-30 13:06:23.956787,2025-06-01 13:06:23.956787,2.0,-81.1,-68.8,Within range,Delivered
+SHIP-00046,S-2025-0046,Genomics Partner Lab,BlueDart Cold Chain,AWB38625772,2025-07-22 02:58:56.834222,2025-07-27 02:58:56.834222,5.0,-74.0,-75.5,Within range,Delivered
+SHIP-00047,S-2025-0047,Central Immunology Lab,WorldCourier,AWB57510095,2026-01-04 12:30:36.125839,2026-01-08 12:30:36.125839,4.0,-76.9,-69.5,Within range,Delivered
+SHIP-00049,S-2025-0049,Central Immunology Lab,WorldCourier,AWB55652376,2025-01-16 01:56:22.391041,2025-01-18 01:56:22.391041,2.0,-77.4,-62.1,Within range,Delivered
+SHIP-00051,S-2025-0051,Genomics Partner Lab,WorldCourier,AWB96880940,2025-02-06 04:21:49.020239,2025-02-11 04:21:49.020239,5.0,-76.1,-61.1,Within range,Delivered
+SHIP-00054,S-2025-0054,Genomics Partner Lab,WorldCourier,AWB34166228,2025-12-04 06:57:46.701508,2025-12-05 06:57:46.701508,1.0,-73.7,-3.2,Excursion,Received - temperature review
+SHIP-00056,S-2025-0056,External Biomarker CRO,DHL Medical Express,AWB49626357,2025-08-03 07:21:13.643415,2025-08-04 07:21:13.643415,1.0,-77.3,-60.5,Within range,Delivered
+SHIP-00059,S-2025-0059,Genomics Partner Lab,DHL Medical Express,AWB56430900,2025-05-24 01:55:04.205884,2025-05-27 01:55:04.205884,3.0,-78.1,-79.2,Within range,Delivered
+SHIP-00060,S-2025-0060,External Biomarker CRO,BlueDart Cold Chain,AWB15764084,2025-07-05 21:55:04.005193,,,-76.0,-73.6,Within range,In transit
+SHIP-00062,S-2025-0062,External Biomarker CRO,DHL Medical Express,AWB86525530,2025-03-25 17:53:07.129293,2025-03-26 17:53:07.129293,1.0,-83.9,-67.6,Within range,Delivered
+SHIP-00063,S-2025-0063,External Biomarker CRO,WorldCourier,AWB75454050,2025-08-12 05:51:54.531890,2025-08-15 05:51:54.531890,3.0,-77.7,-63.1,Within range,Delivered
+SHIP-00068,S-2025-0068,Genomics Partner Lab,WorldCourier,AWB98614662,2025-08-04 04:15:53.612793,2025-08-09 04:15:53.612793,5.0,-73.0,-69.7,Within range,Delivered
+SHIP-00069,S-2025-0069,External Biomarker CRO,DHL Medical Express,AWB19164905,2025-12-23 22:37:17.580310,2025-12-24 22:37:17.580310,1.0,-77.1,-19.3,Excursion,Received - temperature review
+SHIP-00071,S-2025-0071,Central Immunology Lab,DHL Medical Express,AWB71116678,2025-07-16 22:51:58.086843,2025-07-17 22:51:58.086843,1.0,-79.0,-76.8,Within range,Delivered
+SHIP-00073,S-2025-0073,Genomics Partner Lab,BlueDart Cold Chain,AWB27902325,2025-04-10 23:18:27.807910,,,-75.5,-68.0,Within range,In transit
+SHIP-00075,S-2025-0075,Genomics Partner Lab,DHL Medical Express,AWB81266255,2025-06-03 23:38:30.245253,2025-06-04 23:38:30.245253,1.0,-80.7,-66.5,Within range,Delivered
+SHIP-00076,S-2025-0076,Genomics Partner Lab,BlueDart Cold Chain,AWB83421927,2025-04-01 02:43:55.712460,2025-04-05 02:43:55.712460,4.0,-80.0,-73.5,Within range,Delivered
+SHIP-00078,S-2025-0078,External Biomarker CRO,WorldCourier,AWB59709946,2025-11-05 05:41:28.162128,2025-11-09 05:41:28.162128,4.0,-81.6,-67.8,Within range,Delivered
+SHIP-00083,S-2025-0083,Central Immunology Lab,DHL Medical Express,AWB27916685,2025-08-24 02:33:04.289704,2025-08-27 02:33:04.289704,3.0,-84.1,-74.7,Within range,Delivered
+SHIP-00084,S-2025-0084,Genomics Partner Lab,WorldCourier,AWB77152019,2025-10-29 18:51:04.908010,2025-10-31 18:51:04.908010,2.0,-78.2,-81.4,Within range,Delivered
+SHIP-00085,S-2025-0085,Central Immunology Lab,WorldCourier,AWB91040498,2025-02-26 02:26:26.447419,2025-03-03 02:26:26.447419,5.0,-77.7,-65.2,Within range,Delivered
+SHIP-00086,S-2025-0086,External Biomarker CRO,WorldCourier,AWB10057807,2025-06-05 07:53:05.036571,2025-06-07 07:53:05.036571,2.0,-73.7,-72.8,Within range,Delivered
+SHIP-00087,S-2025-0087,Central Immunology Lab,DHL Medical Express,AWB32023235,2025-05-19 09:42:50.596535,2025-05-23 09:42:50.596535,4.0,-70.5,-60.5,Within range,Delivered
+SHIP-00090,S-2025-0090,External Biomarker CRO,DHL Medical Express,AWB64848642,2025-10-09 04:50:56.893944,2025-10-14 04:50:56.893944,5.0,-80.6,-65.3,Within range,Delivered
+SHIP-00095,S-2025-0095,Central Immunology Lab,WorldCourier,AWB44053459,2025-04-08 21:37:39.067257,2025-04-10 21:37:39.067257,2.0,-79.5,-58.3,Within range,Delivered
+SHIP-00097,S-2025-0097,External Biomarker CRO,BlueDart Cold Chain,AWB14385018,2025-06-01 08:14:53.755878,,,-84.3,-61.1,Within range,In transit
+SHIP-00099,S-2025-0099,External Biomarker CRO,WorldCourier,AWB75928733,2025-09-25 08:48:09.935151,2025-09-27 08:48:09.935151,2.0,-77.1,-72.6,Within range,Delivered
+SHIP-00101,S-2025-0101,Central Immunology Lab,DHL Medical Express,AWB39702190,2025-03-01 05:46:31.875306,2025-03-02 05:46:31.875306,1.0,-76.0,-51.6,Within range,Delivered
+SHIP-00106,S-2025-0106,Genomics Partner Lab,BlueDart Cold Chain,AWB58242900,2025-12-11 23:32:37.571904,2025-12-13 23:32:37.571904,2.0,-73.6,-62.1,Within range,Delivered
+SHIP-00107,S-2025-0107,Central Immunology Lab,BlueDart Cold Chain,AWB56288739,2025-11-09 06:11:39.677014,2025-11-12 06:11:39.677014,3.0,-77.9,-69.5,Within range,Delivered
+SHIP-00109,S-2025-0109,Genomics Partner Lab,BlueDart Cold Chain,AWB99898524,2025-03-09 15:22:43.061549,2025-03-14 15:22:43.061549,5.0,-75.1,-64.1,Within range,Delivered
+SHIP-00110,S-2025-0110,External Biomarker CRO,WorldCourier,AWB50115939,2025-03-04 10:16:31.380489,2025-03-09 10:16:31.380489,5.0,-77.0,-55.9,Within range,Delivered
+SHIP-00111,S-2025-0111,External Biomarker CRO,BlueDart Cold Chain,AWB45896038,2025-03-05 01:49:16.448121,2025-03-06 01:49:16.448121,1.0,-75.6,-67.7,Within range,Delivered
+SHIP-00112,S-2025-0112,Central Immunology Lab,DHL Medical Express,AWB45140185,2025-05-01 15:19:02.912874,2025-05-06 15:19:02.912874,5.0,-78.7,-62.9,Within range,Delivered
+SHIP-00114,S-2025-0114,Central Immunology Lab,DHL Medical Express,AWB76833318,2025-06-17 14:43:37.676126,2025-06-22 14:43:37.676126,5.0,-80.5,-58.5,Within range,Delivered
+SHIP-00116,S-2025-0116,Central Immunology Lab,DHL Medical Express,AWB35815199,2025-12-16 13:25:18.710960,2025-12-20 13:25:18.710960,4.0,-77.9,-61.4,Within range,Delivered
+SHIP-00117,S-2025-0117,Genomics Partner Lab,DHL Medical Express,AWB45997013,2025-10-23 02:49:00.369534,2025-10-24 02:49:00.369534,1.0,-81.7,-55.0,Within range,Delivered
+SHIP-00118,S-2025-0118,Genomics Partner Lab,DHL Medical Express,AWB90123213,2025-04-30 23:22:44.526182,2025-05-01 23:22:44.526182,1.0,-78.7,-56.9,Within range,Delivered
+SHIP-00122,S-2025-0122,Genomics Partner Lab,BlueDart Cold Chain,AWB46248520,2025-03-21 09:56:44.384612,2025-03-26 09:56:44.384612,5.0,-79.3,-60.0,Within range,Delivered
+SHIP-00123,S-2025-0123,External Biomarker CRO,DHL Medical Express,AWB89664657,2025-12-18 01:42:49.518442,2025-12-22 01:42:49.518442,4.0,-79.1,-70.5,Within range,Delivered
+SHIP-00125,S-2025-0125,Central Immunology Lab,DHL Medical Express,AWB33669296,2025-12-18 18:45:00.501049,2025-12-21 18:45:00.501049,3.0,-82.7,-58.8,Within range,Delivered
+SHIP-00126,S-2025-0126,Central Immunology Lab,DHL Medical Express,AWB34891480,2025-03-13 15:04:54.136599,,,-75.7,-2.5,Excursion,In transit
+SHIP-00129,S-2025-0129,Central Immunology Lab,BlueDart Cold Chain,AWB91966655,2025-03-18 18:34:14.105067,2025-03-20 18:34:14.105067,2.0,-71.3,-61.0,Within range,Delivered
+SHIP-00130,S-2025-0130,External Biomarker CRO,BlueDart Cold Chain,AWB38588969,2025-06-28 21:27:10.790876,2025-07-02 21:27:10.790876,4.0,-76.5,-25.9,Excursion,Received - temperature review
+SHIP-00135,S-2025-0135,External Biomarker CRO,WorldCourier,AWB19664396,2025-11-24 22:25:36.644716,2025-11-26 22:25:36.644716,2.0,-69.8,-65.5,Within range,Delivered
+SHIP-00138,S-2025-0138,External Biomarker CRO,WorldCourier,AWB64974208,2025-09-01 03:47:32.629923,2025-09-06 03:47:32.629923,5.0,-81.2,-69.8,Within range,Delivered
+SHIP-00139,S-2025-0139,Central Immunology Lab,DHL Medical Express,AWB99156956,2025-08-11 23:01:20.830001,2025-08-14 23:01:20.830001,3.0,-79.5,-48.6,Excursion,Received - temperature review
+SHIP-00140,S-2025-0140,Genomics Partner Lab,DHL Medical Express,AWB26602442,2025-03-17 23:38:36.332105,2025-03-18 23:38:36.332105,1.0,-68.3,-75.7,Within range,Delivered
+SHIP-00142,S-2025-0142,Genomics Partner Lab,WorldCourier,AWB99178934,2025-04-16 01:03:20.581173,2025-04-17 01:03:20.581173,1.0,-72.1,-60.5,Within range,Delivered
+SHIP-00143,S-2025-0143,External Biomarker CRO,DHL Medical Express,AWB14264580,2025-05-01 23:27:03.950985,,,-85.4,-60.0,Within range,In transit
+SHIP-00145,S-2025-0145,Genomics Partner Lab,DHL Medical Express,AWB74463986,2025-02-15 15:15:16.326805,2025-02-16 15:15:16.326805,1.0,-76.7,-70.4,Within range,Delivered
+SHIP-00147,S-2025-0147,Central Immunology Lab,DHL Medical Express,AWB99302247,2025-08-05 07:33:31.950058,2025-08-10 07:33:31.950058,5.0,-81.7,-57.4,Within range,Delivered
+SHIP-00148,S-2025-0148,Central Immunology Lab,WorldCourier,AWB23380484,2025-06-27 11:23:16.410509,2025-07-02 11:23:16.410509,5.0,-78.5,-67.2,Within range,Delivered
+SHIP-00151,S-2025-0151,Genomics Partner Lab,BlueDart Cold Chain,AWB81941910,2025-12-18 14:31:24.316521,2025-12-22 14:31:24.316521,4.0,-84.2,-54.3,Within range,Delivered
+SHIP-00156,S-2025-0156,Central Immunology Lab,BlueDart Cold Chain,AWB96308206,2025-02-10 13:21:01.856301,2025-02-13 13:21:01.856301,3.0,-72.5,-65.6,Within range,Delivered
+SHIP-00158,S-2025-0158,Genomics Partner Lab,WorldCourier,AWB29007434,2025-11-06 20:49:31.617585,2025-11-10 20:49:31.617585,4.0,-76.6,-4.2,Excursion,Received - temperature review
+SHIP-00159,S-2025-0159,External Biomarker CRO,DHL Medical Express,AWB78172503,2025-05-31 15:21:34.129965,2025-06-05 15:21:34.129965,5.0,-79.7,-63.8,Within range,Delivered
+SHIP-00160,S-2025-0160,Genomics Partner Lab,BlueDart Cold Chain,AWB51814232,2025-10-01 08:30:00.980101,2025-10-05 08:30:00.980101,4.0,-77.5,-62.6,Within range,Delivered
+SHIP-00161,S-2025-0161,Central Immunology Lab,WorldCourier,AWB85023692,2025-08-13 10:01:32.294900,2025-08-18 10:01:32.294900,5.0,-70.1,-1.0,Excursion,Received - temperature review
+SHIP-00162,S-2025-0162,Central Immunology Lab,WorldCourier,AWB69584463,2025-07-21 00:59:48.463779,2025-07-23 00:59:48.463779,2.0,-79.8,-73.4,Within range,Delivered
+SHIP-00163,S-2025-0163,External Biomarker CRO,WorldCourier,AWB19409693,2025-08-30 06:23:13.211067,2025-09-03 06:23:13.211067,4.0,-72.6,-61.0,Within range,Delivered
+SHIP-00164,S-2025-0164,Central Immunology Lab,BlueDart Cold Chain,AWB85250419,2026-01-07 11:14:45.404000,2026-01-10 11:14:45.404000,3.0,-80.8,-67.2,Within range,Delivered
+SHIP-00167,S-2025-0167,Central Immunology Lab,BlueDart Cold Chain,AWB19038198,2025-03-24 05:33:58.362039,2025-03-26 05:33:58.362039,2.0,-81.1,-28.4,Excursion,Received - temperature review
+SHIP-00168,S-2025-0168,Central Immunology Lab,WorldCourier,AWB68402064,2025-06-16 23:44:00.452285,2025-06-19 23:44:00.452285,3.0,-75.3,-26.1,Excursion,Received - temperature review
+SHIP-00169,S-2025-0169,Genomics Partner Lab,DHL Medical Express,AWB65516471,2025-10-04 17:51:24.360469,,,-76.2,-64.0,Within range,In transit
+SHIP-00171,S-2025-0171,External Biomarker CRO,BlueDart Cold Chain,AWB61098049,2025-02-12 22:18:57.598943,2025-02-17 22:18:57.598943,5.0,-72.5,-64.4,Within range,Delivered
+SHIP-00173,S-2025-0173,Genomics Partner Lab,DHL Medical Express,AWB47556134,2025-08-02 04:01:56.149252,2025-08-05 04:01:56.149252,3.0,-75.2,-46.1,Excursion,Received - temperature review
+SHIP-00174,S-2025-0174,Genomics Partner Lab,BlueDart Cold Chain,AWB12797576,2025-10-09 19:38:07.445307,2025-10-12 19:38:07.445307,3.0,-80.7,-69.3,Within range,Delivered
+SHIP-00177,S-2025-0177,Genomics Partner Lab,BlueDart Cold Chain,AWB17089375,2025-05-28 11:01:13.205766,2025-05-31 11:01:13.205766,3.0,-79.5,-77.7,Within range,Delivered
+SHIP-00179,S-2025-0179,Genomics Partner Lab,DHL Medical Express,AWB13594773,2025-10-07 20:23:55.850812,2025-10-12 20:23:55.850812,5.0,-78.7,-60.7,Within range,Delivered
+SHIP-00180,S-2025-0180,Genomics Partner Lab,DHL Medical Express,AWB56402374,2025-01-27 10:20:15.604027,2025-01-31 10:20:15.604027,4.0,-78.8,-74.9,Within range,Delivered
+SHIP-00181,S-2025-0181,Central Immunology Lab,DHL Medical Express,AWB48161538,2025-08-01 16:35:20.903763,2025-08-04 16:35:20.903763,3.0,-75.6,-66.5,Within range,Delivered
+SHIP-00182,S-2025-0182,Central Immunology Lab,DHL Medical Express,AWB82904042,2025-05-15 23:00:42.232546,2025-05-20 23:00:42.232546,5.0,-75.0,-69.1,Within range,Delivered
+SHIP-00183,S-2025-0183,External Biomarker CRO,BlueDart Cold Chain,AWB40933906,2025-06-26 02:41:21.245372,2025-06-27 02:41:21.245372,1.0,-81.6,-62.8,Within range,Delivered
+SHIP-00184,S-2025-0184,External Biomarker CRO,DHL Medical Express,AWB62345686,2025-05-21 18:31:19.279131,2025-05-24 18:31:19.279131,3.0,-81.8,-56.5,Within range,Delivered
+SHIP-00186,S-2025-0186,Genomics Partner Lab,WorldCourier,AWB10173673,2025-09-25 07:19:40.461649,2025-09-27 07:19:40.461649,2.0,-80.0,-69.3,Within range,Delivered
+SHIP-00193,S-2025-0193,External Biomarker CRO,BlueDart Cold Chain,AWB84738941,2025-03-31 01:19:15.026239,2025-04-03 01:19:15.026239,3.0,-75.5,-77.6,Within range,Delivered
+SHIP-00195,S-2025-0195,Central Immunology Lab,DHL Medical Express,AWB22821226,2025-12-08 20:26:28.824121,2025-12-11 20:26:28.824121,3.0,-78.9,-63.9,Within range,Delivered
+SHIP-00199,S-2025-0199,External Biomarker CRO,DHL Medical Express,AWB76127025,2025-06-14 16:35:34.455446,2025-06-16 16:35:34.455446,2.0,-78.4,-63.2,Within range,Delivered
+SHIP-00201,S-2025-0201,Central Immunology Lab,WorldCourier,AWB57731051,2025-05-03 17:37:36.645491,2025-05-05 17:37:36.645491,2.0,-79.7,-71.1,Within range,Delivered
+SHIP-00202,S-2025-0202,External Biomarker CRO,DHL Medical Express,AWB59640517,2025-07-20 01:41:40.636965,2025-07-25 01:41:40.636965,5.0,-74.2,-57.4,Within range,Delivered
+SHIP-00203,S-2025-0203,Central Immunology Lab,BlueDart Cold Chain,AWB56683155,2025-04-29 00:28:58.215796,2025-05-02 00:28:58.215796,3.0,-77.1,-64.4,Within range,Delivered
+SHIP-00205,S-2025-0205,Central Immunology Lab,BlueDart Cold Chain,AWB18915562,2025-05-27 08:18:43.031986,2025-06-01 08:18:43.031986,5.0,-72.3,-64.0,Within range,Delivered
+SHIP-00207,S-2025-0207,Genomics Partner Lab,BlueDart Cold Chain,AWB62749843,2025-08-26 11:37:51.089715,2025-08-30 11:37:51.089715,4.0,-76.8,-53.0,Within range,Delivered
+SHIP-00208,S-2025-0208,External Biomarker CRO,DHL Medical Express,AWB83788081,2025-12-25 03:38:47.782647,2025-12-29 03:38:47.782647,4.0,-74.5,-71.7,Within range,Delivered
+SHIP-00209,S-2025-0209,Genomics Partner Lab,BlueDart Cold Chain,AWB26003301,2025-08-14 08:22:17.891668,2025-08-19 08:22:17.891668,5.0,-85.5,-74.0,Within range,Delivered
+SHIP-00211,S-2025-0211,Genomics Partner Lab,WorldCourier,AWB28153894,2025-12-18 09:02:58.564995,2025-12-21 09:02:58.564995,3.0,-75.1,-9.5,Excursion,Received - temperature review
+SHIP-00213,S-2025-0213,External Biomarker CRO,BlueDart Cold Chain,AWB45637056,2025-05-18 11:50:14.529176,2025-05-19 11:50:14.529176,1.0,-77.9,-73.2,Within range,Delivered
+SHIP-00214,S-2025-0214,Genomics Partner Lab,WorldCourier,AWB66616763,2025-11-11 16:11:11.793635,2025-11-12 16:11:11.793635,1.0,-79.6,-73.9,Within range,Delivered
+SHIP-00215,S-2025-0215,External Biomarker CRO,BlueDart Cold Chain,AWB56969843,2025-03-14 17:57:52.350688,2025-03-19 17:57:52.350688,5.0,-76.7,-29.0,Excursion,Received - temperature review
+SHIP-00216,S-2025-0216,External Biomarker CRO,BlueDart Cold Chain,AWB10806303,2025-06-17 06:27:08.182721,2025-06-21 06:27:08.182721,4.0,-80.9,-74.5,Within range,Delivered
+SHIP-00217,S-2025-0217,Central Immunology Lab,WorldCourier,AWB29811796,2025-09-07 02:49:16.977435,2025-09-10 02:49:16.977435,3.0,-83.5,-53.5,Within range,Delivered
+SHIP-00218,S-2025-0218,External Biomarker CRO,WorldCourier,AWB74641568,2025-11-11 02:52:32.060569,2025-11-12 02:52:32.060569,1.0,-84.1,-15.5,Excursion,Received - temperature review
+SHIP-00219,S-2025-0219,External Biomarker CRO,BlueDart Cold Chain,AWB74448996,2025-06-03 00:08:53.201965,2025-06-07 00:08:53.201965,4.0,-72.6,-49.0,Excursion,Received - temperature review
+SHIP-00220,S-2025-0220,Central Immunology Lab,BlueDart Cold Chain,AWB99609835,2025-07-22 17:25:19.236282,2025-07-25 17:25:19.236282,3.0,-79.3,-70.6,Within range,Delivered
+SHIP-00223,S-2025-0223,Genomics Partner Lab,WorldCourier,AWB60863329,2025-01-21 00:53:02.852106,2025-01-24 00:53:02.852106,3.0,-77.9,-4.0,Excursion,Received - temperature review
+SHIP-00226,S-2025-0226,Central Immunology Lab,WorldCourier,AWB49198395,2025-05-08 12:26:50.599194,2025-05-09 12:26:50.599194,1.0,-75.0,-63.5,Within range,Delivered
+SHIP-00227,S-2025-0227,Genomics Partner Lab,DHL Medical Express,AWB53202789,2025-02-09 23:16:16.070064,2025-02-13 23:16:16.070064,4.0,-77.7,-55.6,Within range,Delivered
+SHIP-00228,S-2025-0228,External Biomarker CRO,BlueDart Cold Chain,AWB13754442,2025-02-11 20:00:43.123903,2025-02-12 20:00:43.123903,1.0,-75.2,-57.3,Within range,Delivered
+SHIP-00230,S-2025-0230,Genomics Partner Lab,BlueDart Cold Chain,AWB77815049,2025-08-21 16:23:22.023368,2025-08-24 16:23:22.023368,3.0,-80.9,-49.3,Excursion,Received - temperature review
+SHIP-00232,S-2025-0232,Central Immunology Lab,DHL Medical Express,AWB26126918,2025-06-11 15:19:26.613654,2025-06-13 15:19:26.613654,2.0,-86.0,-71.3,Within range,Delivered
+SHIP-00233,S-2025-0233,External Biomarker CRO,DHL Medical Express,AWB84537501,2025-12-11 11:11:45.384173,2025-12-15 11:11:45.384173,4.0,-75.9,-69.2,Within range,Delivered
+SHIP-00234,S-2025-0234,External Biomarker CRO,DHL Medical Express,AWB22218985,2025-07-13 08:58:35.557372,2025-07-18 08:58:35.557372,5.0,-80.5,-73.2,Within range,Delivered
+SHIP-00235,S-2025-0235,External Biomarker CRO,BlueDart Cold Chain,AWB72569333,2025-09-05 02:14:32.784446,2025-09-09 02:14:32.784446,4.0,-76.8,-63.8,Within range,Delivered
+SHIP-00236,S-2025-0236,Genomics Partner Lab,WorldCourier,AWB15260884,2025-04-23 10:47:15.995228,,,-79.0,-68.5,Within range,In transit
+SHIP-00237,S-2025-0237,Genomics Partner Lab,BlueDart Cold Chain,AWB43252393,2025-11-26 02:01:53.572452,2025-11-27 02:01:53.572452,1.0,-73.2,-72.4,Within range,Delivered
+SHIP-00244,S-2025-0244,External Biomarker CRO,WorldCourier,AWB61732715,2025-02-27 06:56:30.255919,,,-80.7,-58.9,Within range,In transit
+SHIP-00245,S-2025-0245,External Biomarker CRO,WorldCourier,AWB29734457,2025-05-04 12:39:26.984845,2025-05-05 12:39:26.984845,1.0,-76.9,-50.3,Within range,Delivered
+SHIP-00251,S-2025-0251,Genomics Partner Lab,BlueDart Cold Chain,AWB14514827,2025-03-28 04:12:29.897620,2025-04-01 04:12:29.897620,4.0,-73.3,-4.4,Excursion,Received - temperature review
+SHIP-00255,S-2025-0255,External Biomarker CRO,DHL Medical Express,AWB38946010,2025-03-17 07:59:33.913264,2025-03-19 07:59:33.913264,2.0,-79.3,-66.0,Within range,Delivered
+SHIP-00256,S-2025-0256,External Biomarker CRO,BlueDart Cold Chain,AWB59367625,2025-07-05 18:04:24.448154,2025-07-08 18:04:24.448154,3.0,-81.5,-72.8,Within range,Delivered
+SHIP-00259,S-2025-0259,Genomics Partner Lab,BlueDart Cold Chain,AWB99685472,2025-05-06 23:36:24.804373,2025-05-09 23:36:24.804373,3.0,-75.7,-61.8,Within range,Delivered

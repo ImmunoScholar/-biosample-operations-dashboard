@@ -1,0 +1,1296 @@
+audit_id,sample_id,event_datetime,event_type,actor,previous_status,new_status,note
+AUD-000001,S-2025-0001,2025-02-05 01:44:54.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000002,S-2025-0001,2025-02-05 03:17:03.691548,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000003,S-2025-0001,2025-02-05 05:20:33.914633,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000004,S-2025-0002,2025-10-01 12:26:11.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000005,S-2025-0002,2025-10-01 17:26:23.909352,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000006,S-2025-0002,2025-10-01 18:14:18.492346,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001049,S-2025-0002,2025-10-09 18:14:18.492346,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_13.csv; reconcile=Matched
+AUD-000781,S-2025-0002,2025-10-29 18:14:18.492346,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB53019756
+AUD-000782,S-2025-0002,2025-11-02 18:14:18.492346,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-51.9 C
+AUD-001050,S-2025-0002,2025-11-14 18:14:18.492346,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_01.csv; reconcile=Matched
+AUD-001051,S-2025-0002,2025-11-14 18:14:18.492346,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_07.csv; reconcile=Matched
+AUD-000007,S-2025-0003,2025-08-26 19:40:42.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000008,S-2025-0003,2025-08-26 22:18:53.710749,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000009,S-2025-0003,2025-08-26 23:58:14.629791,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000010,S-2025-0004,2025-06-13 18:40:00.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000011,S-2025-0004,2025-06-13 20:31:20.698693,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000012,S-2025-0004,2025-06-13 22:22:40.192518,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000783,S-2025-0004,2025-07-07 22:22:40.192518,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB88030503
+AUD-000784,S-2025-0004,2025-07-08 22:22:40.192518,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-65.7 C
+AUD-000013,S-2025-0005,2025-03-28 20:11:04.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000014,S-2025-0005,2025-03-28 23:44:31.910361,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000015,S-2025-0005,2025-03-29 01:11:22.209616,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000785,S-2025-0005,2025-04-26 01:11:22.209616,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB23143522
+AUD-000786,S-2025-0005,2025-04-29 01:11:22.209616,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-57.5 C
+AUD-000016,S-2025-0006,2025-06-05 17:50:44.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000017,S-2025-0006,2025-06-05 22:35:41.283322,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000018,S-2025-0006,2025-06-05 23:45:37.373046,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000787,S-2025-0006,2025-07-05 23:45:37.373046,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB35948670
+AUD-000788,S-2025-0006,2025-07-08 23:45:37.373046,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-71.8 C
+AUD-001052,S-2025-0006,2025-07-16 23:45:37.373046,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_04.csv; reconcile=Matched
+AUD-000019,S-2025-0007,2025-12-13 05:22:26.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000020,S-2025-0007,2025-12-13 12:39:08.612743,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000021,S-2025-0007,2025-12-13 14:09:07.525598,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000789,S-2025-0007,2026-01-09 14:09:07.525598,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB58336501
+AUD-001053,S-2025-0007,2026-01-09 14:09:07.525598,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_13.csv; reconcile=Matched
+AUD-000790,S-2025-0007,2026-01-11 14:09:07.525598,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-64.3 C
+AUD-000022,S-2025-0008,2025-02-10 21:22:28.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000023,S-2025-0008,2025-02-10 22:39:39.963641,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000024,S-2025-0008,2025-02-10 23:43:57.069744,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000025,S-2025-0009,2025-12-01 20:49:08.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000026,S-2025-0009,2025-12-01 21:54:09.250233,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000027,S-2025-0009,2025-12-01 23:34:56.681284,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001054,S-2025-0009,2026-01-21 23:34:56.681284,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_13.csv; reconcile=Matched
+AUD-000028,S-2025-0010,2025-06-08 07:05:53.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000029,S-2025-0010,2025-06-08 11:38:33.174872,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000030,S-2025-0010,2025-06-08 13:20:47.922454,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000791,S-2025-0010,2025-07-05 13:20:47.922454,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB93541477
+AUD-000792,S-2025-0010,2025-07-08 13:20:47.922454,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-70.4 C
+AUD-000031,S-2025-0011,2025-02-06 22:44:46.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000032,S-2025-0011,2025-02-07 00:18:30.654442,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000033,S-2025-0011,2025-02-07 01:51:45.046086,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000793,S-2025-0011,2025-03-01 01:51:45.046086,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB86717469
+AUD-000794,S-2025-0011,2025-03-03 01:51:45.046086,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-52.2 C
+AUD-001056,S-2025-0011,2025-03-09 01:51:45.046086,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_07.csv; reconcile=Matched
+AUD-001055,S-2025-0011,2025-03-11 01:51:45.046086,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_01.csv; reconcile=Matched
+AUD-000034,S-2025-0012,2025-06-08 07:13:02.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000035,S-2025-0012,2025-06-08 23:04:52.381379,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000036,S-2025-0012,2025-06-08 23:46:13.122094,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001057,S-2025-0012,2025-06-17 23:46:13.122094,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_04.csv; reconcile=Matched
+AUD-001058,S-2025-0012,2025-06-18 01:46:13.122094,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_01.csv; reconcile=Duplicate result
+AUD-000795,S-2025-0012,2025-07-04 23:46:13.122094,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB11169401
+AUD-000796,S-2025-0012,2025-07-08 23:46:13.122094,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-63.4 C
+AUD-001059,S-2025-0012,2025-07-27 23:46:13.122094,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_02.csv; reconcile=Matched
+AUD-000037,S-2025-0013,2025-11-29 19:53:11.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000038,S-2025-0013,2025-11-29 22:25:18.542181,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000039,S-2025-0013,2025-11-29 23:43:23.749147,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000797,S-2025-0013,2025-12-10 23:43:23.749147,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB36569571
+AUD-000798,S-2025-0013,2025-12-14 23:43:23.749147,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-72.4 C
+AUD-001060,S-2025-0013,2026-01-10 23:43:23.749147,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_09.csv; reconcile=Matched
+AUD-000040,S-2025-0014,2025-09-13 20:37:23.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000041,S-2025-0014,2025-09-14 11:19:03.343705,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000042,S-2025-0014,2025-09-14 11:53:17.285414,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001061,S-2025-0014,2025-10-27 11:53:17.285414,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_05.csv; reconcile=Matched
+AUD-000043,S-2025-0015,2025-08-07 12:17:40.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000044,S-2025-0015,2025-08-07 15:25:45.207849,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000045,S-2025-0015,2025-08-07 17:08:29.309797,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000046,S-2025-0016,2025-06-16 01:15:41.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000047,S-2025-0016,2025-06-16 04:48:44.643208,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000048,S-2025-0016,2025-06-16 06:59:12.490757,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000049,S-2025-0017,2025-09-19 12:32:54.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000050,S-2025-0017,2025-09-19 18:05:11.919123,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000051,S-2025-0017,2025-09-19 20:28:13.481322,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000052,S-2025-0018,2025-01-11 12:28:08.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000053,S-2025-0018,2025-01-11 12:52:08.000000,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000054,S-2025-0018,2025-01-11 13:40:43.059719,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000799,S-2025-0018,2025-02-03 13:40:43.059719,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB49541505
+AUD-000800,S-2025-0018,2025-02-04 13:40:43.059719,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-76.2 C
+AUD-001062,S-2025-0018,2025-02-09 13:40:43.059719,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_06.csv; reconcile=Matched
+AUD-001063,S-2025-0018,2025-03-04 13:40:43.059719,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_12.csv; reconcile=Matched
+AUD-000055,S-2025-0019,2025-02-02 04:28:03.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000056,S-2025-0019,2025-02-02 07:08:35.602976,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000057,S-2025-0019,2025-02-02 08:55:11.653877,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000801,S-2025-0019,2025-02-18 08:55:11.653877,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB95156388
+AUD-000802,S-2025-0019,2025-02-23 08:55:11.653877,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-70.5 C
+AUD-000058,S-2025-0020,2025-09-20 05:47:52.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000059,S-2025-0020,2025-09-20 13:01:32.650456,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000060,S-2025-0020,2025-09-20 13:49:42.477213,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001065,S-2025-0020,2025-10-10 13:49:42.477213,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_06.csv; reconcile=Matched
+AUD-001066,S-2025-0020,2025-10-27 13:49:42.477213,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_01.csv; reconcile=Matched
+AUD-001064,S-2025-0020,2025-11-05 13:49:42.477213,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_11.csv; reconcile=Matched
+AUD-000061,S-2025-0021,2025-04-30 10:51:45.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000062,S-2025-0021,2025-04-30 12:21:45.492988,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000063,S-2025-0021,2025-04-30 15:18:37.318729,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001067,S-2025-0021,2025-05-16 15:18:37.318729,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_12.csv; reconcile=Matched
+AUD-000803,S-2025-0021,2025-05-20 15:18:37.318729,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB20335120
+AUD-000804,S-2025-0021,2025-05-21 15:18:37.318729,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-59.2 C
+AUD-000064,S-2025-0022,2025-12-13 21:12:32.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000065,S-2025-0022,2025-12-14 07:24:49.322946,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000066,S-2025-0022,2025-12-14 08:33:21.335575,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000067,S-2025-0023,2025-06-11 06:28:06.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000068,S-2025-0023,2025-06-11 14:16:18.148245,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000069,S-2025-0023,2025-06-11 15:16:58.723654,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000805,S-2025-0023,2025-06-17 15:16:58.723654,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB19129154
+AUD-001068,S-2025-0023,2025-06-21 15:16:58.723654,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_02.csv; reconcile=Matched
+AUD-000806,S-2025-0023,2025-06-22 15:16:58.723654,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-0.4 C
+AUD-000070,S-2025-0024,2025-06-24 03:49:42.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000071,S-2025-0024,2025-06-24 11:31:51.123052,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000072,S-2025-0024,2025-06-24 14:01:55.977406,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000807,S-2025-0024,2025-07-05 14:01:55.977406,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB85611512
+AUD-000073,S-2025-0025,2025-08-30 18:26:34.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000074,S-2025-0025,2025-08-30 23:07:36.045654,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000075,S-2025-0025,2025-08-30 23:44:57.760329,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000808,S-2025-0025,2025-09-12 23:44:57.760329,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB26990100
+AUD-000809,S-2025-0025,2025-09-15 23:44:57.760329,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-66.8 C
+AUD-001069,S-2025-0025,2025-09-15 23:44:57.760329,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_15.csv; reconcile=Matched
+AUD-001072,S-2025-0025,2025-09-17 23:44:57.760329,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_04.csv; reconcile=Matched
+AUD-001071,S-2025-0025,2025-09-21 23:44:57.760329,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_08.csv; reconcile=Matched
+AUD-001070,S-2025-0025,2025-10-01 23:44:57.760329,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_08.csv; reconcile=Matched
+AUD-000076,S-2025-0026,2025-10-19 11:21:06.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000077,S-2025-0026,2025-10-19 14:10:21.742476,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000078,S-2025-0026,2025-10-19 15:46:47.647330,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000079,S-2025-0027,2025-03-09 07:58:55.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000080,S-2025-0027,2025-03-09 10:38:48.532447,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000081,S-2025-0027,2025-03-09 12:27:16.823657,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000810,S-2025-0027,2025-03-16 12:27:16.823657,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB47475573
+AUD-000811,S-2025-0027,2025-03-20 12:27:16.823657,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-70.0 C
+AUD-000082,S-2025-0028,2025-01-30 07:00:46.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000083,S-2025-0028,2025-01-30 11:47:46.003463,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000084,S-2025-0028,2025-01-30 13:44:37.526326,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000812,S-2025-0028,2025-02-18 13:44:37.526326,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB19473183
+AUD-000813,S-2025-0028,2025-02-23 13:44:37.526326,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-26.8 C
+AUD-000085,S-2025-0029,2025-12-01 22:51:06.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000086,S-2025-0029,2025-12-02 01:13:20.708108,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000087,S-2025-0029,2025-12-02 03:04:07.293311,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000814,S-2025-0029,2025-12-05 03:04:07.293311,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB65815243
+AUD-000815,S-2025-0029,2025-12-09 03:04:07.293311,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-58.9 C
+AUD-000088,S-2025-0030,2025-01-08 00:55:05.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000089,S-2025-0030,2025-01-08 01:19:05.000000,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000090,S-2025-0030,2025-01-08 02:46:06.524605,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001073,S-2025-0030,2025-01-12 02:46:06.524605,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_03.csv; reconcile=Failed QC
+AUD-001075,S-2025-0030,2025-01-18 02:46:06.524605,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_02.csv; reconcile=Matched
+AUD-001074,S-2025-0030,2025-01-22 02:46:06.524605,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_07.csv; reconcile=Matched
+AUD-000816,S-2025-0030,2025-02-02 02:46:06.524605,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB54240918
+AUD-000817,S-2025-0030,2025-02-05 02:46:06.524605,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-65.4 C
+AUD-000091,S-2025-0031,2025-09-13 08:21:01.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000092,S-2025-0031,2025-09-13 10:38:12.364510,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000093,S-2025-0031,2025-09-13 12:47:04.912831,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000818,S-2025-0031,2025-09-19 12:47:04.912831,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB17642448
+AUD-000819,S-2025-0031,2025-09-20 12:47:04.912831,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-66.4 C
+AUD-001077,S-2025-0031,2025-09-20 12:47:04.912831,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_06.csv; reconcile=Matched
+AUD-001078,S-2025-0031,2025-10-24 12:47:04.912831,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_07.csv; reconcile=Matched
+AUD-001076,S-2025-0031,2025-10-31 12:47:04.912831,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_13.csv; reconcile=Matched
+AUD-000094,S-2025-0032,2025-07-15 11:44:19.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000095,S-2025-0032,2025-07-15 14:44:18.947985,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000096,S-2025-0032,2025-07-15 15:37:05.105648,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000820,S-2025-0032,2025-08-09 15:37:05.105648,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB15569692
+AUD-001079,S-2025-0032,2025-08-18 15:37:05.105648,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_12.csv; reconcile=Matched
+AUD-000097,S-2025-0033,2025-04-08 15:48:53.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000098,S-2025-0033,2025-04-08 18:41:11.268672,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000099,S-2025-0033,2025-04-08 21:12:33.989663,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001080,S-2025-0033,2025-04-24 21:12:33.989663,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_06.csv; reconcile=Matched
+AUD-000100,S-2025-0034,2025-07-01 21:34:23.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000101,S-2025-0034,2025-07-02 01:12:54.339273,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000102,S-2025-0034,2025-07-02 01:24:54.339273,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001081,S-2025-0034,2025-07-19 01:24:54.339273,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_01.csv; reconcile=Matched
+AUD-000821,S-2025-0034,2025-07-29 01:24:54.339273,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB18721617
+AUD-000822,S-2025-0034,2025-08-02 01:24:54.339273,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-74.1 C
+AUD-000103,S-2025-0035,2025-08-27 18:53:54.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000104,S-2025-0035,2025-08-27 22:56:47.172704,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000105,S-2025-0035,2025-08-28 00:13:14.551941,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000823,S-2025-0035,2025-09-01 00:13:14.551941,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB11121909
+AUD-000824,S-2025-0035,2025-09-03 00:13:14.551941,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-71.9 C
+AUD-001083,S-2025-0035,2025-10-05 00:13:14.551941,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_14.csv; reconcile=Unexpected result
+AUD-001082,S-2025-0035,2025-10-20 00:13:14.551941,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_03.csv; reconcile=Matched
+AUD-000106,S-2025-0036,2025-12-08 21:03:59.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000107,S-2025-0036,2025-12-08 21:53:41.612111,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000108,S-2025-0036,2025-12-08 22:49:12.385722,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001084,S-2025-0036,2026-01-05 22:49:12.385722,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_07.csv; reconcile=Matched
+AUD-000109,S-2025-0037,2025-09-02 12:29:36.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000110,S-2025-0037,2025-09-02 17:51:32.654724,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000111,S-2025-0037,2025-09-02 18:40:22.411200,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001085,S-2025-0037,2025-10-01 18:40:22.411200,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_14.csv; reconcile=Matched
+AUD-000112,S-2025-0038,2025-01-29 12:17:00.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000113,S-2025-0038,2025-01-29 16:14:34.255230,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000114,S-2025-0038,2025-01-29 16:26:34.255230,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000115,S-2025-0039,2025-06-08 03:06:00.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000116,S-2025-0039,2025-06-08 08:24:47.011136,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000117,S-2025-0039,2025-06-08 08:46:45.329438,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000825,S-2025-0039,2025-06-13 08:46:45.329438,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB72390930
+AUD-000826,S-2025-0039,2025-06-18 08:46:45.329438,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-59.2 C
+AUD-001087,S-2025-0039,2025-06-18 08:46:45.329438,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_05.csv; reconcile=Matched
+AUD-001086,S-2025-0039,2025-07-19 08:46:45.329438,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_13.csv; reconcile=Matched
+AUD-000118,S-2025-0040,2025-12-06 14:10:21.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000119,S-2025-0040,2025-12-06 17:37:43.697818,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000120,S-2025-0040,2025-12-06 18:26:12.632015,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000827,S-2025-0040,2025-12-08 18:26:12.632015,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB43001880
+AUD-000828,S-2025-0040,2025-12-11 18:26:12.632015,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-65.2 C
+AUD-001088,S-2025-0040,2026-01-22 18:26:12.632015,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_10.csv; reconcile=Matched
+AUD-000121,S-2025-0041,2025-04-18 04:49:01.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000122,S-2025-0041,2025-04-18 11:06:59.451496,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000123,S-2025-0041,2025-04-18 11:50:34.981883,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000829,S-2025-0041,2025-04-26 11:50:34.981883,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB50606461
+AUD-000830,S-2025-0041,2025-04-28 11:50:34.981883,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-85.2 C
+AUD-001089,S-2025-0041,2025-05-16 11:50:34.981883,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_11.csv; reconcile=Matched
+AUD-000124,S-2025-0042,2025-07-06 18:12:00.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000125,S-2025-0042,2025-07-07 01:33:22.600665,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000126,S-2025-0042,2025-07-07 03:57:34.301222,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001090,S-2025-0042,2025-07-25 03:57:34.301222,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_10.csv; reconcile=Matched
+AUD-000831,S-2025-0042,2025-07-31 03:57:34.301222,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB63066236
+AUD-000832,S-2025-0042,2025-08-01 03:57:34.301222,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-68.6 C
+AUD-000127,S-2025-0043,2025-01-19 16:24:19.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000128,S-2025-0043,2025-01-19 20:40:12.770961,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000129,S-2025-0043,2025-01-19 22:19:36.430107,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000130,S-2025-0044,2025-05-28 08:07:34.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000131,S-2025-0044,2025-05-28 12:45:30.265496,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000132,S-2025-0044,2025-05-28 13:06:23.956787,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000833,S-2025-0044,2025-05-30 13:06:23.956787,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB60780839
+AUD-000834,S-2025-0044,2025-06-01 13:06:23.956787,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-68.8 C
+AUD-001091,S-2025-0044,2025-06-12 13:06:23.956787,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_11.csv; reconcile=Matched
+AUD-001092,S-2025-0044,2025-07-07 15:06:23.956787,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_04.csv; reconcile=Duplicate result
+AUD-000133,S-2025-0045,2025-11-20 03:25:08.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000134,S-2025-0045,2025-11-20 06:28:52.060246,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000135,S-2025-0045,2025-11-20 08:07:20.566216,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001093,S-2025-0045,2025-12-23 08:07:20.566216,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_10.csv; reconcile=Matched
+AUD-000136,S-2025-0046,2025-06-27 12:59:22.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000137,S-2025-0046,2025-06-28 01:24:06.097587,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000138,S-2025-0046,2025-06-28 02:58:56.834222,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001094,S-2025-0046,2025-07-12 02:58:56.834222,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_14.csv; reconcile=Matched
+AUD-000835,S-2025-0046,2025-07-22 02:58:56.834222,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB38625772
+AUD-001095,S-2025-0046,2025-07-26 02:58:56.834222,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_06.csv; reconcile=Matched
+AUD-000836,S-2025-0046,2025-07-27 02:58:56.834222,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-75.5 C
+AUD-000139,S-2025-0047,2025-12-14 05:43:02.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000140,S-2025-0047,2025-12-14 11:41:18.224094,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000141,S-2025-0047,2025-12-14 12:30:36.125839,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001100,S-2025-0047,2026-01-03 12:30:36.125839,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_10.csv; reconcile=Matched
+AUD-000837,S-2025-0047,2026-01-04 12:30:36.125839,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB57510095
+AUD-000838,S-2025-0047,2026-01-08 12:30:36.125839,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-69.5 C
+AUD-001098,S-2025-0047,2026-01-25 12:30:36.125839,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_03.csv; reconcile=Matched
+AUD-001097,S-2025-0047,2026-01-28 12:30:36.125839,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_07.csv; reconcile=Matched
+AUD-001096,S-2025-0047,2026-02-03 12:30:36.125839,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_01.csv; reconcile=Matched
+AUD-001099,S-2025-0047,2026-02-04 12:30:36.125839,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_07.csv; reconcile=Matched
+AUD-000142,S-2025-0048,2025-11-22 02:54:16.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000143,S-2025-0048,2025-11-22 06:59:41.632630,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000144,S-2025-0048,2025-11-22 09:49:10.017353,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000145,S-2025-0049,2025-01-12 21:20:26.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000146,S-2025-0049,2025-01-13 01:04:31.539940,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000147,S-2025-0049,2025-01-13 01:56:22.391041,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000839,S-2025-0049,2025-01-16 01:56:22.391041,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB55652376
+AUD-000840,S-2025-0049,2025-01-18 01:56:22.391041,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-62.1 C
+AUD-001101,S-2025-0049,2025-01-23 01:56:22.391041,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_04.csv; reconcile=Matched
+AUD-000148,S-2025-0050,2025-05-28 10:42:03.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000149,S-2025-0050,2025-05-28 12:27:40.758030,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000150,S-2025-0050,2025-05-28 12:50:34.605367,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000151,S-2025-0051,2025-01-30 21:09:15.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000152,S-2025-0051,2025-01-31 03:32:59.428017,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000153,S-2025-0051,2025-01-31 04:21:49.020239,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000841,S-2025-0051,2025-02-06 04:21:49.020239,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB96880940
+AUD-000842,S-2025-0051,2025-02-11 04:21:49.020239,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-61.1 C
+AUD-001102,S-2025-0051,2025-03-06 04:21:49.020239,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_13.csv; reconcile=Matched
+AUD-000154,S-2025-0052,2025-04-17 21:25:35.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000155,S-2025-0052,2025-04-17 23:56:55.025947,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000156,S-2025-0052,2025-04-18 01:55:02.781192,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000157,S-2025-0053,2025-06-07 10:01:08.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000158,S-2025-0053,2025-06-07 13:56:09.052336,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000159,S-2025-0053,2025-06-07 15:42:44.899125,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000160,S-2025-0054,2025-11-14 00:01:07.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000161,S-2025-0054,2025-11-14 05:32:25.790170,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000162,S-2025-0054,2025-11-14 06:57:46.701508,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000843,S-2025-0054,2025-12-04 06:57:46.701508,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB34166228
+AUD-000844,S-2025-0054,2025-12-05 06:57:46.701508,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-3.2 C
+AUD-001103,S-2025-0054,2025-12-17 06:57:46.701508,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_01.csv; reconcile=Matched
+AUD-001105,S-2025-0054,2025-12-24 06:57:46.701508,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_10.csv; reconcile=Matched
+AUD-001104,S-2025-0054,2026-01-06 06:57:46.701508,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_08.csv; reconcile=Matched
+AUD-000163,S-2025-0055,2025-07-04 20:58:44.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000164,S-2025-0055,2025-07-05 04:15:28.129007,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000165,S-2025-0055,2025-07-05 04:27:28.129007,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000166,S-2025-0056,2025-07-08 02:34:41.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000167,S-2025-0056,2025-07-08 06:03:11.491515,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000168,S-2025-0056,2025-07-08 07:21:13.643415,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000845,S-2025-0056,2025-08-03 07:21:13.643415,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB49626357
+AUD-000846,S-2025-0056,2025-08-04 07:21:13.643415,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-60.5 C
+AUD-001106,S-2025-0056,2025-08-07 07:21:13.643415,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_09.csv; reconcile=Matched
+AUD-000169,S-2025-0057,2025-02-09 19:32:47.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000170,S-2025-0057,2025-02-09 20:58:49.453581,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000171,S-2025-0057,2025-02-09 22:36:14.342246,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000172,S-2025-0058,2025-05-04 17:53:03.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000173,S-2025-0058,2025-05-04 18:21:18.443236,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000174,S-2025-0058,2025-05-04 20:05:33.251662,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000175,S-2025-0059,2025-05-04 20:25:49.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000176,S-2025-0059,2025-05-05 00:14:47.193968,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000177,S-2025-0059,2025-05-05 01:55:04.205884,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000847,S-2025-0059,2025-05-24 01:55:04.205884,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB56430900
+AUD-000848,S-2025-0059,2025-05-27 01:55:04.205884,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-79.2 C
+AUD-000178,S-2025-0060,2025-06-16 07:18:00.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000179,S-2025-0060,2025-06-16 20:48:54.434987,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000180,S-2025-0060,2025-06-16 21:55:04.005193,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000849,S-2025-0060,2025-07-05 21:55:04.005193,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB15764084
+AUD-000181,S-2025-0061,2025-12-10 10:42:45.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000182,S-2025-0061,2025-12-10 13:35:26.637190,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000183,S-2025-0061,2025-12-10 14:49:09.084349,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000184,S-2025-0062,2025-02-26 12:10:16.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000185,S-2025-0062,2025-02-26 16:29:37.582613,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000186,S-2025-0062,2025-02-26 17:53:07.129293,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001108,S-2025-0062,2025-03-15 17:53:07.129293,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_09.csv; reconcile=Matched
+AUD-001107,S-2025-0062,2025-03-24 17:53:07.129293,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_14.csv; reconcile=Matched
+AUD-000850,S-2025-0062,2025-03-25 17:53:07.129293,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB86525530
+AUD-000851,S-2025-0062,2025-03-26 17:53:07.129293,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-67.6 C
+AUD-000187,S-2025-0063,2025-07-30 02:38:13.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000188,S-2025-0063,2025-07-30 03:26:32.361146,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000189,S-2025-0063,2025-07-30 05:51:54.531890,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000852,S-2025-0063,2025-08-12 05:51:54.531890,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB75454050
+AUD-000853,S-2025-0063,2025-08-15 05:51:54.531890,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-63.1 C
+AUD-001110,S-2025-0063,2025-08-22 05:51:54.531890,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_09.csv; reconcile=Matched
+AUD-001109,S-2025-0063,2025-09-13 05:51:54.531890,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_08.csv; reconcile=Matched
+AUD-000190,S-2025-0064,2025-01-12 09:57:53.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000191,S-2025-0064,2025-01-12 13:25:03.765929,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000192,S-2025-0064,2025-01-12 15:22:57.426800,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000193,S-2025-0065,2025-07-07 23:51:09.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000194,S-2025-0065,2025-07-08 03:52:42.874015,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000195,S-2025-0065,2025-07-08 04:39:12.184849,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000196,S-2025-0066,2025-07-13 03:11:48.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000197,S-2025-0066,2025-07-13 07:06:17.062795,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000198,S-2025-0066,2025-07-13 08:56:58.198075,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000199,S-2025-0067,2025-04-19 04:12:03.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000200,S-2025-0067,2025-04-19 09:34:32.110658,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000201,S-2025-0067,2025-04-19 11:55:15.685963,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000202,S-2025-0068,2025-07-14 22:03:36.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000203,S-2025-0068,2025-07-15 02:41:26.668772,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000204,S-2025-0068,2025-07-15 04:15:53.612793,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000854,S-2025-0068,2025-08-04 04:15:53.612793,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB98614662
+AUD-000855,S-2025-0068,2025-08-09 04:15:53.612793,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-69.7 C
+AUD-001111,S-2025-0068,2025-08-17 04:15:53.612793,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_05.csv; reconcile=Matched
+AUD-000205,S-2025-0069,2025-12-07 17:28:35.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000206,S-2025-0069,2025-12-07 20:28:48.336488,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000207,S-2025-0069,2025-12-07 22:37:17.580310,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000856,S-2025-0069,2025-12-23 22:37:17.580310,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB19164905
+AUD-000857,S-2025-0069,2025-12-24 22:37:17.580310,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-19.3 C
+AUD-001112,S-2025-0069,2025-12-25 22:37:17.580310,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_12.csv; reconcile=Matched
+AUD-000208,S-2025-0070,2025-04-07 12:35:41.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000209,S-2025-0070,2025-04-07 13:48:14.374138,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000210,S-2025-0070,2025-04-07 15:21:21.796749,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000211,S-2025-0071,2025-06-15 19:04:58.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000212,S-2025-0071,2025-06-15 20:27:34.888954,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000213,S-2025-0071,2025-06-15 22:51:58.086843,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001113,S-2025-0071,2025-07-05 22:51:58.086843,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_07.csv; reconcile=Matched
+AUD-000858,S-2025-0071,2025-07-16 22:51:58.086843,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB71116678
+AUD-000859,S-2025-0071,2025-07-17 22:51:58.086843,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-76.8 C
+AUD-000214,S-2025-0072,2025-02-04 21:47:27.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000215,S-2025-0072,2025-02-04 22:11:27.000000,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000216,S-2025-0072,2025-02-05 00:41:01.824269,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000217,S-2025-0073,2025-03-18 18:42:58.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000218,S-2025-0073,2025-03-18 21:58:22.920507,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000219,S-2025-0073,2025-03-18 23:18:27.807910,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000860,S-2025-0073,2025-04-10 23:18:27.807910,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB27902325
+AUD-000220,S-2025-0074,2025-01-28 15:27:46.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000221,S-2025-0074,2025-01-28 18:42:45.052986,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000222,S-2025-0074,2025-01-28 20:07:20.295745,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000223,S-2025-0075,2025-05-03 17:59:49.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000224,S-2025-0075,2025-05-03 22:31:35.743500,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000225,S-2025-0075,2025-05-03 23:38:30.245253,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000861,S-2025-0075,2025-06-03 23:38:30.245253,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB81266255
+AUD-000862,S-2025-0075,2025-06-04 23:38:30.245253,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-66.5 C
+AUD-000226,S-2025-0076,2025-03-26 22:30:19.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000227,S-2025-0076,2025-03-27 01:21:06.228250,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000228,S-2025-0076,2025-03-27 02:43:55.712460,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000863,S-2025-0076,2025-04-01 02:43:55.712460,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB83421927
+AUD-000864,S-2025-0076,2025-04-05 02:43:55.712460,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-73.5 C
+AUD-001115,S-2025-0076,2025-04-23 02:43:55.712460,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_03.csv; reconcile=Matched
+AUD-001114,S-2025-0076,2025-05-05 02:43:55.712460,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_05.csv; reconcile=Matched
+AUD-000229,S-2025-0077,2025-05-31 18:23:05.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000230,S-2025-0077,2025-05-31 18:51:30.001111,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000231,S-2025-0077,2025-05-31 19:52:04.524315,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000232,S-2025-0078,2025-10-19 23:48:55.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000233,S-2025-0078,2025-10-20 03:10:45.706338,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000234,S-2025-0078,2025-10-20 05:41:28.162128,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000865,S-2025-0078,2025-11-05 05:41:28.162128,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB59709946
+AUD-001116,S-2025-0078,2025-11-07 05:41:28.162128,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_15.csv; reconcile=Matched
+AUD-000866,S-2025-0078,2025-11-09 05:41:28.162128,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-67.8 C
+AUD-000235,S-2025-0079,2025-01-26 12:09:59.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000236,S-2025-0079,2025-01-26 14:22:15.314047,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000237,S-2025-0079,2025-01-26 16:34:52.233597,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001119,S-2025-0079,2025-02-06 16:34:52.233597,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_12.csv; reconcile=Matched
+AUD-001120,S-2025-0079,2025-02-19 16:34:52.233597,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_06.csv; reconcile=Unexpected result
+AUD-001117,S-2025-0079,2025-03-02 16:34:52.233597,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_08.csv; reconcile=Matched
+AUD-001118,S-2025-0079,2025-03-03 16:34:52.233597,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_02.csv; reconcile=Matched
+AUD-000238,S-2025-0080,2025-01-06 09:26:29.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000239,S-2025-0080,2025-01-06 12:22:31.930830,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000240,S-2025-0080,2025-01-06 13:39:24.236943,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000241,S-2025-0081,2025-05-13 15:53:09.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000242,S-2025-0081,2025-05-13 17:14:40.020427,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000243,S-2025-0081,2025-05-13 19:18:09.549879,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000244,S-2025-0082,2025-10-21 12:49:55.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000245,S-2025-0082,2025-10-21 16:38:40.421842,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000246,S-2025-0082,2025-10-21 16:50:40.421842,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000247,S-2025-0083,2025-08-12 20:03:57.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000248,S-2025-0083,2025-08-13 01:51:10.196535,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000249,S-2025-0083,2025-08-13 02:33:04.289704,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000867,S-2025-0083,2025-08-24 02:33:04.289704,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB27916685
+AUD-000868,S-2025-0083,2025-08-27 02:33:04.289704,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-74.7 C
+AUD-001121,S-2025-0083,2025-08-28 02:33:04.289704,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_01.csv; reconcile=Matched
+AUD-000250,S-2025-0084,2025-10-03 14:35:39.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000251,S-2025-0084,2025-10-03 18:09:04.182826,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000252,S-2025-0084,2025-10-03 18:51:04.908010,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000869,S-2025-0084,2025-10-29 18:51:04.908010,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB77152019
+AUD-000870,S-2025-0084,2025-10-31 18:51:04.908010,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-81.4 C
+AUD-001122,S-2025-0084,2025-11-07 18:51:04.908010,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_09.csv; reconcile=Matched
+AUD-000253,S-2025-0085,2025-02-05 13:41:17.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000254,S-2025-0085,2025-02-06 00:48:32.226228,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000255,S-2025-0085,2025-02-06 02:26:26.447419,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000871,S-2025-0085,2025-02-26 02:26:26.447419,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB91040498
+AUD-001125,S-2025-0085,2025-02-27 02:26:26.447419,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_11.csv; reconcile=Matched
+AUD-000872,S-2025-0085,2025-03-03 02:26:26.447419,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-65.2 C
+AUD-001123,S-2025-0085,2025-03-04 02:26:26.447419,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_09.csv; reconcile=Matched
+AUD-001124,S-2025-0085,2025-03-13 02:26:26.447419,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_03.csv; reconcile=Matched
+AUD-000256,S-2025-0086,2025-05-21 02:38:08.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000257,S-2025-0086,2025-05-21 06:23:59.668139,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000258,S-2025-0086,2025-05-21 07:53:05.036571,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000873,S-2025-0086,2025-06-05 07:53:05.036571,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB10057807
+AUD-001127,S-2025-0086,2025-06-06 07:53:05.036571,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_10.csv; reconcile=Unexpected result
+AUD-000874,S-2025-0086,2025-06-07 07:53:05.036571,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-72.8 C
+AUD-001126,S-2025-0086,2025-07-11 07:53:05.036571,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_14.csv; reconcile=Matched
+AUD-000259,S-2025-0087,2025-04-27 05:26:55.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000260,S-2025-0087,2025-04-27 08:02:55.913174,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000261,S-2025-0087,2025-04-27 09:42:50.596535,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000875,S-2025-0087,2025-05-19 09:42:50.596535,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB32023235
+AUD-000876,S-2025-0087,2025-05-23 09:42:50.596535,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-60.5 C
+AUD-001128,S-2025-0087,2025-05-24 09:42:50.596535,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_14.csv; reconcile=Matched
+AUD-000262,S-2025-0088,2025-09-26 02:51:59.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000263,S-2025-0088,2025-09-26 07:03:28.483321,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000264,S-2025-0088,2025-09-26 08:40:44.923955,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000265,S-2025-0089,2025-09-09 14:57:11.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000266,S-2025-0089,2025-09-09 18:28:38.984278,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000267,S-2025-0089,2025-09-09 20:13:01.590282,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001129,S-2025-0089,2025-09-30 20:13:01.590282,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_12.csv; reconcile=Matched
+AUD-000268,S-2025-0090,2025-09-05 00:41:15.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000269,S-2025-0090,2025-09-05 04:03:02.093111,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000270,S-2025-0090,2025-09-05 04:50:56.893944,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001130,S-2025-0090,2025-09-15 04:50:56.893944,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_12.csv; reconcile=Matched
+AUD-000877,S-2025-0090,2025-10-09 04:50:56.893944,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB64848642
+AUD-000878,S-2025-0090,2025-10-14 04:50:56.893944,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-65.3 C
+AUD-001131,S-2025-0090,2025-10-18 04:50:56.893944,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_09.csv; reconcile=Matched
+AUD-000271,S-2025-0091,2025-08-09 00:23:50.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000272,S-2025-0091,2025-08-09 05:57:08.803903,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000273,S-2025-0091,2025-08-09 07:38:24.957136,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000274,S-2025-0092,2025-01-18 19:46:30.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000275,S-2025-0092,2025-01-18 23:42:10.936629,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000276,S-2025-0092,2025-01-19 01:02:55.999056,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001132,S-2025-0092,2025-01-29 01:02:55.999056,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_02.csv; reconcile=Matched
+AUD-001133,S-2025-0092,2025-02-09 01:02:55.999056,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_10.csv; reconcile=Matched
+AUD-000277,S-2025-0093,2025-11-03 15:21:19.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000278,S-2025-0093,2025-11-04 01:31:29.052933,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000279,S-2025-0093,2025-11-04 03:13:39.190951,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000280,S-2025-0094,2025-03-30 06:03:36.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000281,S-2025-0094,2025-03-30 10:31:54.809777,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000282,S-2025-0094,2025-03-30 11:28:21.551337,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000283,S-2025-0095,2025-03-18 15:42:20.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000284,S-2025-0095,2025-03-18 19:44:13.244902,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000285,S-2025-0095,2025-03-18 21:37:39.067257,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000879,S-2025-0095,2025-04-08 21:37:39.067257,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB44053459
+AUD-000880,S-2025-0095,2025-04-10 21:37:39.067257,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-58.3 C
+AUD-001135,S-2025-0095,2025-04-25 21:37:39.067257,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_13.csv; reconcile=Matched
+AUD-001134,S-2025-0095,2025-04-29 21:37:39.067257,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_09.csv; reconcile=Matched
+AUD-000286,S-2025-0096,2025-04-07 10:25:16.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000287,S-2025-0096,2025-04-07 18:33:08.855981,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000288,S-2025-0096,2025-04-07 20:11:55.982850,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000289,S-2025-0097,2025-05-03 04:39:52.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000290,S-2025-0097,2025-05-03 07:28:27.158405,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000291,S-2025-0097,2025-05-03 08:14:53.755878,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000881,S-2025-0097,2025-06-01 08:14:53.755878,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB14385018
+AUD-000292,S-2025-0098,2025-07-09 21:39:00.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000293,S-2025-0098,2025-07-10 03:36:00.259218,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000294,S-2025-0098,2025-07-10 03:48:00.259218,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000295,S-2025-0099,2025-09-03 03:16:41.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000296,S-2025-0099,2025-09-03 06:54:51.436717,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000297,S-2025-0099,2025-09-03 08:48:09.935151,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001136,S-2025-0099,2025-09-22 08:48:09.935151,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_05.csv; reconcile=Matched
+AUD-000882,S-2025-0099,2025-09-25 08:48:09.935151,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB75928733
+AUD-000883,S-2025-0099,2025-09-27 08:48:09.935151,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-72.6 C
+AUD-000298,S-2025-0100,2025-04-02 02:19:12.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000299,S-2025-0100,2025-04-02 03:56:37.489734,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000300,S-2025-0100,2025-04-02 07:03:50.198446,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001138,S-2025-0100,2025-04-17 07:03:50.198446,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_01.csv; reconcile=Matched
+AUD-001139,S-2025-0100,2025-04-17 07:03:50.198446,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_03.csv; reconcile=Matched
+AUD-001137,S-2025-0100,2025-05-01 07:03:50.198446,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_02.csv; reconcile=Matched
+AUD-000301,S-2025-0101,2025-02-10 02:08:18.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000302,S-2025-0101,2025-02-10 04:07:09.027120,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000303,S-2025-0101,2025-02-10 05:46:31.875306,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001141,S-2025-0101,2025-02-23 05:46:31.875306,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_07.csv; reconcile=Matched
+AUD-000884,S-2025-0101,2025-03-01 05:46:31.875306,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB39702190
+AUD-000885,S-2025-0101,2025-03-02 05:46:31.875306,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-51.6 C
+AUD-001140,S-2025-0101,2025-03-03 05:46:31.875306,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_12.csv; reconcile=Matched
+AUD-000304,S-2025-0102,2025-09-28 18:05:31.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000305,S-2025-0102,2025-09-28 22:16:21.680592,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000306,S-2025-0102,2025-09-29 00:44:41.763396,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000307,S-2025-0103,2025-11-08 16:05:40.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000308,S-2025-0103,2025-11-08 17:10:42.163072,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000309,S-2025-0103,2025-11-08 18:52:21.134380,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000310,S-2025-0104,2025-05-29 12:54:23.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000311,S-2025-0104,2025-05-29 15:48:31.889539,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000312,S-2025-0104,2025-05-29 16:00:31.889539,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000313,S-2025-0105,2025-02-23 16:00:35.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000314,S-2025-0105,2025-02-23 17:46:05.833307,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000315,S-2025-0105,2025-02-23 19:40:42.193177,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001143,S-2025-0105,2025-03-16 19:40:42.193177,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_06.csv; reconcile=Matched
+AUD-001142,S-2025-0105,2025-04-02 19:40:42.193177,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_12.csv; reconcile=Matched
+AUD-000316,S-2025-0106,2025-11-30 18:24:07.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000317,S-2025-0106,2025-11-30 22:07:30.576844,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000318,S-2025-0106,2025-11-30 23:32:37.571904,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000886,S-2025-0106,2025-12-11 23:32:37.571904,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB58242900
+AUD-000887,S-2025-0106,2025-12-13 23:32:37.571904,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-62.1 C
+AUD-000319,S-2025-0107,2025-10-08 02:22:26.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000320,S-2025-0107,2025-10-08 04:54:52.019580,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000321,S-2025-0107,2025-10-08 06:11:39.677014,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001146,S-2025-0107,2025-10-30 06:11:39.677014,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_13.csv; reconcile=Matched
+AUD-000888,S-2025-0107,2025-11-09 06:11:39.677014,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB56288739
+AUD-000889,S-2025-0107,2025-11-12 06:11:39.677014,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-69.5 C
+AUD-001144,S-2025-0107,2025-11-15 06:11:39.677014,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_15.csv; reconcile=Matched
+AUD-001145,S-2025-0107,2025-11-23 06:11:39.677014,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_09.csv; reconcile=Matched
+AUD-000322,S-2025-0108,2025-01-29 14:55:16.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000323,S-2025-0108,2025-01-29 20:54:16.372722,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000324,S-2025-0108,2025-01-29 23:00:14.700280,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000325,S-2025-0109,2025-02-10 08:34:55.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000326,S-2025-0109,2025-02-10 14:14:27.922167,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000327,S-2025-0109,2025-02-10 15:22:43.061549,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001147,S-2025-0109,2025-02-15 15:22:43.061549,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_11.csv; reconcile=Matched
+AUD-000890,S-2025-0109,2025-03-09 15:22:43.061549,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB99898524
+AUD-000891,S-2025-0109,2025-03-14 15:22:43.061549,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-64.1 C
+AUD-000328,S-2025-0110,2025-02-26 08:25:59.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000329,S-2025-0110,2025-02-26 08:49:59.000000,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000330,S-2025-0110,2025-02-26 10:16:31.380489,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000892,S-2025-0110,2025-03-04 10:16:31.380489,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB50115939
+AUD-000893,S-2025-0110,2025-03-09 10:16:31.380489,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-55.9 C
+AUD-001148,S-2025-0110,2025-04-11 10:16:31.380489,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_09.csv; reconcile=Matched
+AUD-000331,S-2025-0111,2025-02-25 21:54:43.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000332,S-2025-0111,2025-02-26 01:31:27.008825,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000333,S-2025-0111,2025-02-26 01:49:16.448121,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001150,S-2025-0111,2025-03-04 01:49:16.448121,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_04.csv; reconcile=Matched
+AUD-000894,S-2025-0111,2025-03-05 01:49:16.448121,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB45896038
+AUD-000895,S-2025-0111,2025-03-06 01:49:16.448121,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-67.7 C
+AUD-001152,S-2025-0111,2025-03-15 01:49:16.448121,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_14.csv; reconcile=Matched
+AUD-001149,S-2025-0111,2025-03-17 01:49:16.448121,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_04.csv; reconcile=Matched
+AUD-001151,S-2025-0111,2025-04-06 01:49:16.448121,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_08.csv; reconcile=Matched
+AUD-000334,S-2025-0112,2025-03-30 12:39:16.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000335,S-2025-0112,2025-03-30 13:03:16.000000,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000336,S-2025-0112,2025-03-30 15:19:02.912874,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001153,S-2025-0112,2025-04-28 15:19:02.912874,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_03.csv; reconcile=Matched
+AUD-000896,S-2025-0112,2025-05-01 15:19:02.912874,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB45140185
+AUD-000897,S-2025-0112,2025-05-06 15:19:02.912874,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-62.9 C
+AUD-000337,S-2025-0113,2025-01-28 02:03:57.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000338,S-2025-0113,2025-01-28 05:52:03.015569,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000339,S-2025-0113,2025-01-28 08:06:02.857749,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001154,S-2025-0113,2025-02-15 08:06:02.857749,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_11.csv; reconcile=Failed QC
+AUD-000340,S-2025-0114,2025-06-08 09:41:32.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000341,S-2025-0114,2025-06-08 14:04:46.086481,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000342,S-2025-0114,2025-06-08 14:43:37.676126,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000898,S-2025-0114,2025-06-17 14:43:37.676126,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB76833318
+AUD-000899,S-2025-0114,2025-06-22 14:43:37.676126,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-58.5 C
+AUD-001155,S-2025-0114,2025-06-23 14:43:37.676126,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_04.csv; reconcile=Matched
+AUD-001156,S-2025-0114,2025-07-31 14:43:37.676126,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_15.csv; reconcile=Matched
+AUD-000343,S-2025-0115,2025-05-09 06:13:46.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000344,S-2025-0115,2025-05-09 18:09:28.890243,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000345,S-2025-0115,2025-05-09 18:50:07.249754,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001157,S-2025-0115,2025-05-20 18:50:07.249754,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_06.csv; reconcile=Matched
+AUD-001158,S-2025-0115,2025-06-21 18:50:07.249754,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_03.csv; reconcile=Matched
+AUD-000346,S-2025-0116,2025-11-15 07:20:26.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000347,S-2025-0116,2025-11-15 11:41:43.943251,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000348,S-2025-0116,2025-11-15 13:25:18.710960,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001161,S-2025-0116,2025-12-07 13:25:18.710960,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_06.csv; reconcile=Matched
+AUD-000900,S-2025-0116,2025-12-16 13:25:18.710960,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB35815199
+AUD-000901,S-2025-0116,2025-12-20 13:25:18.710960,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-61.4 C
+AUD-001159,S-2025-0116,2025-12-20 13:25:18.710960,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_07.csv; reconcile=Matched
+AUD-001160,S-2025-0116,2026-01-02 13:25:18.710960,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_07.csv; reconcile=Matched
+AUD-000349,S-2025-0117,2025-10-04 20:41:01.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000350,S-2025-0117,2025-10-05 00:29:12.219246,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000351,S-2025-0117,2025-10-05 02:49:00.369534,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000902,S-2025-0117,2025-10-23 02:49:00.369534,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB45997013
+AUD-000903,S-2025-0117,2025-10-24 02:49:00.369534,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-55.0 C
+AUD-001162,S-2025-0117,2025-11-01 02:49:00.369534,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_06.csv; reconcile=Matched
+AUD-001164,S-2025-0117,2025-11-11 02:49:00.369534,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_09.csv; reconcile=Matched
+AUD-001163,S-2025-0117,2025-11-14 02:49:00.369534,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_07.csv; reconcile=Matched
+AUD-000352,S-2025-0118,2025-04-18 17:27:50.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000353,S-2025-0118,2025-04-18 20:56:51.025474,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000354,S-2025-0118,2025-04-18 23:22:44.526182,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001165,S-2025-0118,2025-04-27 23:22:44.526182,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_13.csv; reconcile=Matched
+AUD-000904,S-2025-0118,2025-04-30 23:22:44.526182,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB90123213
+AUD-000905,S-2025-0118,2025-05-01 23:22:44.526182,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-56.9 C
+AUD-000355,S-2025-0119,2025-07-20 00:47:01.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000356,S-2025-0119,2025-07-20 02:31:05.856771,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000357,S-2025-0119,2025-07-20 04:57:08.888729,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000358,S-2025-0120,2025-01-19 07:58:29.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000359,S-2025-0120,2025-01-19 10:39:22.847693,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000360,S-2025-0120,2025-01-19 11:42:43.875543,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000361,S-2025-0121,2025-08-17 20:32:01.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000362,S-2025-0121,2025-08-18 01:45:03.998984,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000363,S-2025-0121,2025-08-18 02:33:16.558793,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000364,S-2025-0122,2025-03-10 06:09:33.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000365,S-2025-0122,2025-03-10 07:54:03.084731,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000366,S-2025-0122,2025-03-10 09:56:44.384612,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001169,S-2025-0122,2025-03-20 09:56:44.384612,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_11.csv; reconcile=Matched
+AUD-000906,S-2025-0122,2025-03-21 09:56:44.384612,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB46248520
+AUD-000907,S-2025-0122,2025-03-26 09:56:44.384612,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-60.0 C
+AUD-001166,S-2025-0122,2025-03-26 09:56:44.384612,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_15.csv; reconcile=Matched
+AUD-001167,S-2025-0122,2025-04-07 09:56:44.384612,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_04.csv; reconcile=Failed QC
+AUD-001168,S-2025-0122,2025-04-17 09:56:44.384612,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_02.csv; reconcile=Matched
+AUD-000367,S-2025-0123,2025-11-23 23:07:45.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000368,S-2025-0123,2025-11-23 23:31:45.000000,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000369,S-2025-0123,2025-11-24 01:42:49.518442,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001170,S-2025-0123,2025-12-12 01:42:49.518442,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_05.csv; reconcile=Matched
+AUD-000908,S-2025-0123,2025-12-18 01:42:49.518442,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB89664657
+AUD-000909,S-2025-0123,2025-12-22 01:42:49.518442,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-70.5 C
+AUD-000370,S-2025-0124,2025-06-24 14:31:30.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000371,S-2025-0124,2025-06-25 03:15:52.786246,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000372,S-2025-0124,2025-06-25 04:35:27.621428,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000373,S-2025-0125,2025-11-21 14:49:27.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000374,S-2025-0125,2025-11-21 16:39:29.346878,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000375,S-2025-0125,2025-11-21 18:45:00.501049,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000910,S-2025-0125,2025-12-18 18:45:00.501049,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB33669296
+AUD-000911,S-2025-0125,2025-12-21 18:45:00.501049,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-58.8 C
+AUD-001172,S-2025-0125,2026-01-01 18:45:00.501049,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_01.csv; reconcile=Matched
+AUD-001171,S-2025-0125,2026-01-14 18:45:00.501049,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_01.csv; reconcile=Matched
+AUD-000376,S-2025-0126,2025-02-13 09:19:11.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000377,S-2025-0126,2025-02-13 12:12:52.219748,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000378,S-2025-0126,2025-02-13 15:04:54.136599,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001173,S-2025-0126,2025-03-01 15:04:54.136599,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_09.csv; reconcile=Matched
+AUD-000912,S-2025-0126,2025-03-13 15:04:54.136599,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB34891480
+AUD-000379,S-2025-0127,2025-10-20 08:24:01.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000380,S-2025-0127,2025-10-20 13:00:18.617415,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000381,S-2025-0127,2025-10-20 14:38:06.104707,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000382,S-2025-0128,2025-07-24 15:21:39.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000383,S-2025-0128,2025-07-24 19:41:59.987652,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000384,S-2025-0128,2025-07-24 20:42:12.924465,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000385,S-2025-0129,2025-03-09 13:14:06.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000386,S-2025-0129,2025-03-09 16:32:37.179854,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000387,S-2025-0129,2025-03-09 18:34:14.105067,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000913,S-2025-0129,2025-03-18 18:34:14.105067,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB91966655
+AUD-000914,S-2025-0129,2025-03-20 18:34:14.105067,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-61.0 C
+AUD-001175,S-2025-0129,2025-04-03 18:34:14.105067,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_13.csv; reconcile=Matched
+AUD-001174,S-2025-0129,2025-04-16 18:34:14.105067,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_07.csv; reconcile=Matched
+AUD-000388,S-2025-0130,2025-06-16 17:31:29.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000389,S-2025-0130,2025-06-16 20:21:00.436905,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000390,S-2025-0130,2025-06-16 21:27:10.790876,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001176,S-2025-0130,2025-06-22 21:27:10.790876,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_08.csv; reconcile=Matched
+AUD-000915,S-2025-0130,2025-06-28 21:27:10.790876,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB38588969
+AUD-000916,S-2025-0130,2025-07-02 21:27:10.790876,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-25.9 C
+AUD-000391,S-2025-0131,2025-08-14 15:05:36.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000392,S-2025-0131,2025-08-14 21:30:26.431024,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000393,S-2025-0131,2025-08-14 23:25:54.472801,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000394,S-2025-0132,2025-08-09 22:42:11.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000395,S-2025-0132,2025-08-09 23:06:11.000000,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000396,S-2025-0132,2025-08-10 00:53:20.003156,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000397,S-2025-0133,2025-09-17 03:46:05.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000398,S-2025-0133,2025-09-17 08:15:45.538751,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000399,S-2025-0133,2025-09-17 09:23:17.598465,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000400,S-2025-0134,2025-12-10 22:17:17.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000401,S-2025-0134,2025-12-11 01:31:41.741377,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000402,S-2025-0134,2025-12-11 03:10:02.343265,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000403,S-2025-0135,2025-11-10 11:13:18.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000404,S-2025-0135,2025-11-10 22:09:41.346782,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000405,S-2025-0135,2025-11-10 22:25:36.644716,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000917,S-2025-0135,2025-11-24 22:25:36.644716,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB19664396
+AUD-000918,S-2025-0135,2025-11-26 22:25:36.644716,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-65.5 C
+AUD-001177,S-2025-0135,2025-12-13 22:25:36.644716,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_11.csv; reconcile=Matched
+AUD-000406,S-2025-0136,2025-02-20 13:48:58.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000407,S-2025-0136,2025-02-20 17:44:24.621293,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000408,S-2025-0136,2025-02-20 19:18:25.895286,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000409,S-2025-0137,2025-03-28 07:10:53.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000410,S-2025-0137,2025-03-28 10:41:37.715061,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000411,S-2025-0137,2025-03-28 11:49:30.536728,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000412,S-2025-0138,2025-08-11 00:22:34.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000413,S-2025-0138,2025-08-11 02:21:35.305090,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000414,S-2025-0138,2025-08-11 03:47:32.629923,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000919,S-2025-0138,2025-09-01 03:47:32.629923,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB64974208
+AUD-000920,S-2025-0138,2025-09-06 03:47:32.629923,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-69.8 C
+AUD-001178,S-2025-0138,2025-09-23 03:47:32.629923,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_05.csv; reconcile=Matched
+AUD-001179,S-2025-0138,2025-09-26 03:47:32.629923,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_08.csv; reconcile=Matched
+AUD-001180,S-2025-0138,2025-10-02 03:47:32.629923,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_14.csv; reconcile=Matched
+AUD-000415,S-2025-0139,2025-07-10 19:45:49.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000416,S-2025-0139,2025-07-10 21:38:03.765482,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000417,S-2025-0139,2025-07-10 23:01:20.830001,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001182,S-2025-0139,2025-07-23 23:01:20.830001,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_14.csv; reconcile=Matched
+AUD-001183,S-2025-0139,2025-08-04 23:01:20.830001,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_03.csv; reconcile=Matched
+AUD-000921,S-2025-0139,2025-08-11 23:01:20.830001,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB99156956
+AUD-000922,S-2025-0139,2025-08-14 23:01:20.830001,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-48.6 C
+AUD-001181,S-2025-0139,2025-08-15 23:01:20.830001,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_04.csv; reconcile=Matched
+AUD-000418,S-2025-0140,2025-03-01 20:49:31.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000419,S-2025-0140,2025-03-01 23:17:16.438810,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000420,S-2025-0140,2025-03-01 23:38:36.332105,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000923,S-2025-0140,2025-03-17 23:38:36.332105,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB26602442
+AUD-000924,S-2025-0140,2025-03-18 23:38:36.332105,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-75.7 C
+AUD-000421,S-2025-0141,2025-04-15 01:01:09.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000422,S-2025-0141,2025-04-15 03:50:27.068621,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000423,S-2025-0141,2025-04-15 05:30:46.023607,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000424,S-2025-0142,2025-03-22 19:54:00.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000425,S-2025-0142,2025-03-22 23:27:30.052387,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000426,S-2025-0142,2025-03-23 01:03:20.581173,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000925,S-2025-0142,2025-04-16 01:03:20.581173,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB99178934
+AUD-000926,S-2025-0142,2025-04-17 01:03:20.581173,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-60.5 C
+AUD-001184,S-2025-0142,2025-04-26 01:03:20.581173,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_14.csv; reconcile=Matched
+AUD-001185,S-2025-0142,2025-05-10 01:03:20.581173,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_13.csv; reconcile=Matched
+AUD-000427,S-2025-0143,2025-04-16 15:21:33.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000428,S-2025-0143,2025-04-16 22:46:07.984507,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000429,S-2025-0143,2025-04-16 23:27:03.950985,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001186,S-2025-0143,2025-04-22 23:27:03.950985,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_09.csv; reconcile=Matched
+AUD-000927,S-2025-0143,2025-05-01 23:27:03.950985,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB14264580
+AUD-000430,S-2025-0144,2025-10-31 01:03:55.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000431,S-2025-0144,2025-10-31 01:44:57.237280,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000432,S-2025-0144,2025-10-31 02:46:36.905995,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001187,S-2025-0144,2025-11-22 02:46:36.905995,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_04.csv; reconcile=Matched
+AUD-000433,S-2025-0145,2025-02-11 12:07:21.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000434,S-2025-0145,2025-02-11 12:31:21.000000,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000435,S-2025-0145,2025-02-11 15:15:16.326805,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000928,S-2025-0145,2025-02-15 15:15:16.326805,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB74463986
+AUD-000929,S-2025-0145,2025-02-16 15:15:16.326805,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-70.4 C
+AUD-001188,S-2025-0145,2025-02-28 15:15:16.326805,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_09.csv; reconcile=Matched
+AUD-001189,S-2025-0145,2025-03-26 15:15:16.326805,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_03.csv; reconcile=Matched
+AUD-000436,S-2025-0146,2025-04-05 22:52:48.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000437,S-2025-0146,2025-04-06 02:16:57.197051,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000438,S-2025-0146,2025-04-06 03:18:45.563201,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001190,S-2025-0146,2025-04-15 03:18:45.563201,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_06.csv; reconcile=Failed QC
+AUD-000439,S-2025-0147,2025-07-06 03:46:46.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000440,S-2025-0147,2025-07-06 06:07:57.391513,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000441,S-2025-0147,2025-07-06 07:33:31.950058,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000930,S-2025-0147,2025-08-05 07:33:31.950058,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB99302247
+AUD-001191,S-2025-0147,2025-08-08 07:33:31.950058,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_03.csv; reconcile=Matched
+AUD-000931,S-2025-0147,2025-08-10 07:33:31.950058,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-57.4 C
+AUD-000442,S-2025-0148,2025-05-30 05:34:32.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000443,S-2025-0148,2025-05-30 08:57:13.378473,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000444,S-2025-0148,2025-05-30 11:23:16.410509,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001192,S-2025-0148,2025-06-10 11:23:16.410509,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_08.csv; reconcile=Matched
+AUD-000932,S-2025-0148,2025-06-27 11:23:16.410509,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB23380484
+AUD-000933,S-2025-0148,2025-07-02 11:23:16.410509,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-67.2 C
+AUD-000445,S-2025-0149,2025-06-10 03:39:43.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000446,S-2025-0149,2025-06-10 05:52:17.867857,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000447,S-2025-0149,2025-06-10 06:52:32.458211,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000448,S-2025-0150,2025-07-17 01:21:38.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000449,S-2025-0150,2025-07-17 02:52:08.787925,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000450,S-2025-0150,2025-07-17 04:10:05.191291,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000451,S-2025-0151,2025-12-02 06:59:09.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000452,S-2025-0151,2025-12-02 12:54:56.088527,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000453,S-2025-0151,2025-12-02 14:31:24.316521,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001193,S-2025-0151,2025-12-10 14:31:24.316521,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_13.csv; reconcile=Matched
+AUD-000934,S-2025-0151,2025-12-18 14:31:24.316521,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB81941910
+AUD-000935,S-2025-0151,2025-12-22 14:31:24.316521,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-54.3 C
+AUD-000454,S-2025-0152,2025-04-30 16:06:26.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000455,S-2025-0152,2025-04-30 21:14:52.210064,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000456,S-2025-0152,2025-04-30 21:32:00.337298,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000457,S-2025-0153,2025-03-20 13:15:33.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000458,S-2025-0153,2025-03-20 16:13:20.102950,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000459,S-2025-0153,2025-03-20 17:18:43.712324,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001194,S-2025-0153,2025-03-24 17:18:43.712324,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_06.csv; reconcile=Matched
+AUD-001195,S-2025-0153,2025-03-24 19:18:43.712324,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_05.csv; reconcile=Duplicate result
+AUD-001197,S-2025-0153,2025-04-24 17:18:43.712324,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_01.csv; reconcile=Matched
+AUD-001196,S-2025-0153,2025-05-13 17:18:43.712324,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_10.csv; reconcile=Matched
+AUD-000460,S-2025-0154,2025-02-28 04:48:18.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000461,S-2025-0154,2025-02-28 09:32:31.829612,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000462,S-2025-0154,2025-02-28 09:44:31.829612,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000463,S-2025-0155,2025-09-10 21:52:30.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000464,S-2025-0155,2025-09-11 02:18:20.800558,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000465,S-2025-0155,2025-09-11 04:09:25.087756,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001198,S-2025-0155,2025-09-29 04:09:25.087756,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_08.csv; reconcile=Matched
+AUD-000466,S-2025-0156,2025-01-18 08:01:32.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000467,S-2025-0156,2025-01-18 11:53:20.189802,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000468,S-2025-0156,2025-01-18 13:21:01.856301,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000936,S-2025-0156,2025-02-10 13:21:01.856301,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB96308206
+AUD-000937,S-2025-0156,2025-02-13 13:21:01.856301,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-65.6 C
+AUD-000469,S-2025-0157,2025-12-10 17:16:46.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000470,S-2025-0157,2025-12-10 17:40:46.000000,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000471,S-2025-0157,2025-12-10 18:17:47.869341,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000472,S-2025-0158,2025-10-09 15:32:00.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000473,S-2025-0158,2025-10-09 20:24:11.961971,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000474,S-2025-0158,2025-10-09 20:49:31.617585,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000938,S-2025-0158,2025-11-06 20:49:31.617585,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB29007434
+AUD-000939,S-2025-0158,2025-11-10 20:49:31.617585,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-4.2 C
+AUD-000475,S-2025-0159,2025-05-01 10:46:33.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000476,S-2025-0159,2025-05-01 14:21:09.882455,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000477,S-2025-0159,2025-05-01 15:21:34.129965,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001199,S-2025-0159,2025-05-27 15:21:34.129965,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_03.csv; reconcile=Matched
+AUD-000940,S-2025-0159,2025-05-31 15:21:34.129965,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB78172503
+AUD-000941,S-2025-0159,2025-06-05 15:21:34.129965,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-63.8 C
+AUD-000478,S-2025-0160,2025-09-15 01:33:14.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000479,S-2025-0160,2025-09-15 07:01:45.332576,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000480,S-2025-0160,2025-09-15 08:30:00.980101,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000942,S-2025-0160,2025-10-01 08:30:00.980101,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB51814232
+AUD-000943,S-2025-0160,2025-10-05 08:30:00.980101,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-62.6 C
+AUD-000481,S-2025-0161,2025-08-07 03:54:39.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000482,S-2025-0161,2025-08-07 09:42:40.863819,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000483,S-2025-0161,2025-08-07 10:01:32.294900,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000944,S-2025-0161,2025-08-13 10:01:32.294900,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB85023692
+AUD-000945,S-2025-0161,2025-08-18 10:01:32.294900,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-1.0 C
+AUD-001200,S-2025-0161,2025-09-04 10:01:32.294900,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_13.csv; reconcile=Matched
+AUD-000484,S-2025-0162,2025-07-02 20:40:26.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000485,S-2025-0162,2025-07-02 23:55:32.451780,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000486,S-2025-0162,2025-07-03 00:59:48.463779,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000946,S-2025-0162,2025-07-21 00:59:48.463779,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB69584463
+AUD-000947,S-2025-0162,2025-07-23 00:59:48.463779,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-73.4 C
+AUD-001202,S-2025-0162,2025-07-24 00:59:48.463779,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_06.csv; reconcile=Matched
+AUD-001201,S-2025-0162,2025-08-01 00:59:48.463779,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_11.csv; reconcile=Matched
+AUD-000487,S-2025-0163,2025-08-13 03:03:37.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000488,S-2025-0163,2025-08-13 05:45:09.428463,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000489,S-2025-0163,2025-08-13 06:23:13.211067,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000948,S-2025-0163,2025-08-30 06:23:13.211067,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB19409693
+AUD-000949,S-2025-0163,2025-09-03 06:23:13.211067,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-61.0 C
+AUD-001203,S-2025-0163,2025-09-24 06:23:13.211067,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_08.csv; reconcile=Failed QC
+AUD-000490,S-2025-0164,2025-12-05 10:00:03.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000491,S-2025-0164,2025-12-05 10:27:00.631869,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000492,S-2025-0164,2025-12-05 11:14:45.404000,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001204,S-2025-0164,2025-12-25 11:14:45.404000,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_08.csv; reconcile=Matched
+AUD-000950,S-2025-0164,2026-01-07 11:14:45.404000,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB85250419
+AUD-000951,S-2025-0164,2026-01-10 11:14:45.404000,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-67.2 C
+AUD-000493,S-2025-0165,2025-02-17 01:48:59.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000494,S-2025-0165,2025-02-17 03:03:06.206428,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000495,S-2025-0165,2025-02-17 04:11:09.421721,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000496,S-2025-0166,2025-01-14 03:10:13.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000497,S-2025-0166,2025-01-14 06:42:53.143148,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000498,S-2025-0166,2025-01-14 08:45:01.461514,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001206,S-2025-0166,2025-01-25 08:45:01.461514,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_06.csv; reconcile=Matched
+AUD-001205,S-2025-0166,2025-02-04 08:45:01.461514,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_15.csv; reconcile=Matched
+AUD-001207,S-2025-0166,2025-02-06 08:45:01.461514,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_15.csv; reconcile=Failed QC
+AUD-000499,S-2025-0167,2025-02-20 00:53:10.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000500,S-2025-0167,2025-02-20 04:28:03.117039,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000501,S-2025-0167,2025-02-20 05:33:58.362039,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000952,S-2025-0167,2025-03-24 05:33:58.362039,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB19038198
+AUD-000953,S-2025-0167,2025-03-26 05:33:58.362039,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-28.4 C
+AUD-000502,S-2025-0168,2025-05-27 16:29:38.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000503,S-2025-0168,2025-05-27 22:12:50.477087,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000504,S-2025-0168,2025-05-27 23:44:00.452285,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000954,S-2025-0168,2025-06-16 23:44:00.452285,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB68402064
+AUD-000955,S-2025-0168,2025-06-19 23:44:00.452285,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-26.1 C
+AUD-001209,S-2025-0168,2025-07-09 23:44:00.452285,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_08.csv; reconcile=Matched
+AUD-001208,S-2025-0168,2025-07-12 23:44:00.452285,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_14.csv; reconcile=Matched
+AUD-000505,S-2025-0169,2025-09-16 12:28:10.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000506,S-2025-0169,2025-09-16 16:17:40.576150,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000507,S-2025-0169,2025-09-16 17:51:24.360469,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001210,S-2025-0169,2025-09-22 17:51:24.360469,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_10.csv; reconcile=Matched
+AUD-000956,S-2025-0169,2025-10-04 17:51:24.360469,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB65516471
+AUD-001211,S-2025-0169,2025-11-07 17:51:24.360469,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_09.csv; reconcile=Matched
+AUD-000508,S-2025-0170,2025-05-11 13:07:05.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000509,S-2025-0170,2025-05-11 17:00:44.896583,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000510,S-2025-0170,2025-05-11 17:25:44.821883,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000511,S-2025-0171,2025-01-11 17:55:24.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000512,S-2025-0171,2025-01-11 21:22:41.555235,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000513,S-2025-0171,2025-01-11 22:18:57.598943,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000957,S-2025-0171,2025-02-12 22:18:57.598943,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB61098049
+AUD-000958,S-2025-0171,2025-02-17 22:18:57.598943,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-64.4 C
+AUD-001214,S-2025-0171,2025-02-21 22:18:57.598943,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_12.csv; reconcile=Matched
+AUD-001213,S-2025-0171,2025-02-26 22:18:57.598943,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_14.csv; reconcile=Matched
+AUD-001212,S-2025-0171,2025-03-05 22:18:57.598943,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_06.csv; reconcile=Matched
+AUD-000514,S-2025-0172,2025-02-18 17:28:49.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000515,S-2025-0172,2025-02-18 17:52:49.000000,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000516,S-2025-0172,2025-02-18 18:56:44.230694,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000517,S-2025-0173,2025-06-28 22:29:56.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000518,S-2025-0173,2025-06-29 02:10:12.854773,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000519,S-2025-0173,2025-06-29 04:01:56.149252,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000959,S-2025-0173,2025-08-02 04:01:56.149252,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB47556134
+AUD-000960,S-2025-0173,2025-08-05 04:01:56.149252,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-46.1 C
+AUD-001215,S-2025-0173,2025-08-12 04:01:56.149252,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_01.csv; reconcile=Matched
+AUD-000520,S-2025-0174,2025-09-17 14:59:41.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000521,S-2025-0174,2025-09-17 16:14:06.700481,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000522,S-2025-0174,2025-09-17 19:38:07.445307,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000961,S-2025-0174,2025-10-09 19:38:07.445307,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB12797576
+AUD-000962,S-2025-0174,2025-10-12 19:38:07.445307,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-69.3 C
+AUD-001217,S-2025-0174,2025-10-15 19:38:07.445307,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_10.csv; reconcile=Matched
+AUD-001218,S-2025-0174,2025-10-22 19:38:07.445307,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_05.csv; reconcile=Unexpected result
+AUD-001216,S-2025-0174,2025-10-29 21:38:07.445307,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_01.csv; reconcile=Duplicate result
+AUD-000523,S-2025-0175,2025-06-22 15:07:33.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000524,S-2025-0175,2025-06-22 18:45:44.688104,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000525,S-2025-0175,2025-06-22 19:56:45.951744,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000526,S-2025-0176,2025-04-30 22:17:14.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000527,S-2025-0176,2025-05-01 01:34:39.420946,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000528,S-2025-0176,2025-05-01 02:57:12.544286,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000529,S-2025-0177,2025-05-06 07:00:48.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000530,S-2025-0177,2025-05-06 10:03:39.153867,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000531,S-2025-0177,2025-05-06 11:01:13.205766,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001219,S-2025-0177,2025-05-21 11:01:13.205766,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_05.csv; reconcile=Matched
+AUD-000963,S-2025-0177,2025-05-28 11:01:13.205766,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB17089375
+AUD-000964,S-2025-0177,2025-05-31 11:01:13.205766,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-77.7 C
+AUD-000532,S-2025-0178,2025-01-28 18:38:14.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000533,S-2025-0178,2025-01-28 19:02:14.000000,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000534,S-2025-0178,2025-01-28 20:37:00.780001,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000535,S-2025-0179,2025-09-21 07:43:31.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000536,S-2025-0179,2025-09-21 18:51:35.432688,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000537,S-2025-0179,2025-09-21 20:23:55.850812,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000965,S-2025-0179,2025-10-07 20:23:55.850812,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB13594773
+AUD-000966,S-2025-0179,2025-10-12 20:23:55.850812,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-60.7 C
+AUD-001221,S-2025-0179,2025-10-24 20:23:55.850812,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_10.csv; reconcile=Matched
+AUD-001220,S-2025-0179,2025-11-06 20:23:55.850812,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_03.csv; reconcile=Matched
+AUD-000538,S-2025-0180,2025-01-23 05:29:39.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000539,S-2025-0180,2025-01-23 08:48:08.786446,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000540,S-2025-0180,2025-01-23 10:20:15.604027,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000967,S-2025-0180,2025-01-27 10:20:15.604027,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB56402374
+AUD-000968,S-2025-0180,2025-01-31 10:20:15.604027,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-74.9 C
+AUD-001222,S-2025-0180,2025-02-20 10:20:15.604027,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_13.csv; reconcile=Matched
+AUD-000541,S-2025-0181,2025-07-23 11:57:33.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000542,S-2025-0181,2025-07-23 14:35:48.217526,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000543,S-2025-0181,2025-07-23 16:35:20.903763,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001224,S-2025-0181,2025-07-28 16:35:20.903763,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_05.csv; reconcile=Matched
+AUD-000969,S-2025-0181,2025-08-01 16:35:20.903763,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB48161538
+AUD-000970,S-2025-0181,2025-08-04 16:35:20.903763,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-66.5 C
+AUD-001223,S-2025-0181,2025-09-06 16:35:20.903763,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_12.csv; reconcile=Matched
+AUD-000544,S-2025-0182,2025-05-01 09:06:13.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000545,S-2025-0182,2025-05-01 21:39:22.274406,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000546,S-2025-0182,2025-05-01 23:00:42.232546,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001227,S-2025-0182,2025-05-12 23:00:42.232546,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_12.csv; reconcile=Matched
+AUD-000971,S-2025-0182,2025-05-15 23:00:42.232546,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB82904042
+AUD-001226,S-2025-0182,2025-05-15 23:00:42.232546,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_09.csv; reconcile=Matched
+AUD-000972,S-2025-0182,2025-05-20 23:00:42.232546,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-69.1 C
+AUD-001225,S-2025-0182,2025-06-02 23:00:42.232546,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_11.csv; reconcile=Matched
+AUD-001228,S-2025-0182,2025-06-24 23:00:42.232546,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_09.csv; reconcile=Matched
+AUD-000547,S-2025-0183,2025-06-23 10:31:13.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000548,S-2025-0183,2025-06-24 00:53:01.756716,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000549,S-2025-0183,2025-06-24 02:41:21.245372,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000973,S-2025-0183,2025-06-26 02:41:21.245372,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB40933906
+AUD-000974,S-2025-0183,2025-06-27 02:41:21.245372,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-62.8 C
+AUD-001231,S-2025-0183,2025-07-11 02:41:21.245372,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_01.csv; reconcile=Matched
+AUD-001229,S-2025-0183,2025-07-15 02:41:21.245372,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_11.csv; reconcile=Matched
+AUD-001230,S-2025-0183,2025-07-15 04:41:21.245372,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_04.csv; reconcile=Duplicate result
+AUD-001232,S-2025-0183,2025-07-24 02:41:21.245372,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_05.csv; reconcile=Matched
+AUD-000550,S-2025-0184,2025-04-27 16:29:52.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000551,S-2025-0184,2025-04-27 17:58:25.120494,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000552,S-2025-0184,2025-04-27 18:31:19.279131,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000975,S-2025-0184,2025-05-21 18:31:19.279131,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB62345686
+AUD-000976,S-2025-0184,2025-05-24 18:31:19.279131,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-56.5 C
+AUD-001233,S-2025-0184,2025-06-03 18:31:19.279131,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_14.csv; reconcile=Matched
+AUD-000553,S-2025-0185,2025-06-07 20:24:38.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000554,S-2025-0185,2025-06-07 22:00:24.315704,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000555,S-2025-0185,2025-06-07 23:25:07.998969,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000556,S-2025-0186,2025-08-22 05:31:05.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000557,S-2025-0186,2025-08-22 05:55:05.000000,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000558,S-2025-0186,2025-08-22 07:19:40.461649,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000977,S-2025-0186,2025-09-25 07:19:40.461649,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB10173673
+AUD-001234,S-2025-0186,2025-09-25 07:19:40.461649,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_11.csv; reconcile=Matched
+AUD-000978,S-2025-0186,2025-09-27 07:19:40.461649,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-69.3 C
+AUD-000559,S-2025-0187,2025-02-16 15:59:09.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000560,S-2025-0187,2025-02-17 03:02:00.322147,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000561,S-2025-0187,2025-02-17 04:59:12.113709,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000562,S-2025-0188,2025-10-19 14:27:02.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000563,S-2025-0188,2025-10-19 17:47:55.833609,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000564,S-2025-0188,2025-10-19 19:15:32.537180,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001235,S-2025-0188,2025-11-20 19:15:32.537180,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_11.csv; reconcile=Matched
+AUD-000565,S-2025-0189,2025-01-12 09:40:58.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000566,S-2025-0189,2025-01-12 10:49:25.413143,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000567,S-2025-0189,2025-01-12 11:34:38.244098,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000568,S-2025-0190,2025-03-20 06:19:16.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000569,S-2025-0190,2025-03-20 20:00:03.175340,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000570,S-2025-0190,2025-03-20 20:52:46.724482,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000571,S-2025-0191,2025-10-03 05:23:54.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000572,S-2025-0191,2025-10-03 08:59:34.894942,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000573,S-2025-0191,2025-10-03 10:46:43.224382,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000574,S-2025-0192,2025-10-16 07:30:20.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000575,S-2025-0192,2025-10-16 14:02:45.955208,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000576,S-2025-0192,2025-10-16 15:53:16.767528,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000577,S-2025-0193,2025-02-27 18:37:55.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000578,S-2025-0193,2025-02-27 23:35:59.457216,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000579,S-2025-0193,2025-02-28 01:19:15.026239,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001236,S-2025-0193,2025-03-07 01:19:15.026239,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_09.csv; reconcile=Matched
+AUD-001237,S-2025-0193,2025-03-18 01:19:15.026239,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_13.csv; reconcile=Matched
+AUD-000979,S-2025-0193,2025-03-31 01:19:15.026239,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB84738941
+AUD-000980,S-2025-0193,2025-04-03 01:19:15.026239,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-77.6 C
+AUD-000580,S-2025-0194,2025-11-27 23:17:16.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000581,S-2025-0194,2025-11-28 15:11:00.042697,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000582,S-2025-0194,2025-11-28 16:03:30.038322,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000583,S-2025-0195,2025-11-06 15:38:13.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000584,S-2025-0195,2025-11-06 18:51:30.044681,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000585,S-2025-0195,2025-11-06 20:26:28.824121,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000981,S-2025-0195,2025-12-08 20:26:28.824121,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB22821226
+AUD-000982,S-2025-0195,2025-12-11 20:26:28.824121,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-63.9 C
+AUD-000586,S-2025-0196,2025-01-26 10:52:55.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000587,S-2025-0196,2025-01-26 13:38:57.513614,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000588,S-2025-0196,2025-01-26 15:55:47.116570,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000589,S-2025-0197,2025-12-04 10:15:44.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000590,S-2025-0197,2025-12-04 10:58:41.556954,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000591,S-2025-0197,2025-12-04 12:21:16.876285,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000592,S-2025-0198,2025-10-23 03:11:37.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000593,S-2025-0198,2025-10-23 06:05:30.743874,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000594,S-2025-0198,2025-10-23 06:48:46.846878,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000595,S-2025-0199,2025-05-19 14:33:58.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000596,S-2025-0199,2025-05-19 14:57:58.000000,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000597,S-2025-0199,2025-05-19 16:35:34.455446,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000983,S-2025-0199,2025-06-14 16:35:34.455446,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB76127025
+AUD-000984,S-2025-0199,2025-06-16 16:35:34.455446,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-63.2 C
+AUD-001238,S-2025-0199,2025-06-19 16:35:34.455446,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_15.csv; reconcile=Matched
+AUD-001239,S-2025-0199,2025-07-10 16:35:34.455446,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_10.csv; reconcile=Matched
+AUD-000598,S-2025-0200,2025-05-19 13:31:43.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000599,S-2025-0200,2025-05-20 03:31:32.076413,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000600,S-2025-0200,2025-05-20 04:09:18.410027,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000601,S-2025-0201,2025-04-05 14:32:16.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000602,S-2025-0201,2025-04-05 17:17:59.464984,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000603,S-2025-0201,2025-04-05 17:37:36.645491,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001240,S-2025-0201,2025-04-25 17:37:36.645491,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_12.csv; reconcile=Matched
+AUD-000985,S-2025-0201,2025-05-03 17:37:36.645491,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB57731051
+AUD-000986,S-2025-0201,2025-05-05 17:37:36.645491,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-71.1 C
+AUD-001241,S-2025-0201,2025-05-08 17:37:36.645491,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_11.csv; reconcile=Matched
+AUD-000604,S-2025-0202,2025-06-26 00:22:18.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000605,S-2025-0202,2025-06-26 00:54:57.045803,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000606,S-2025-0202,2025-06-26 01:41:40.636965,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000987,S-2025-0202,2025-07-20 01:41:40.636965,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB59640517
+AUD-000988,S-2025-0202,2025-07-25 01:41:40.636965,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-57.4 C
+AUD-001242,S-2025-0202,2025-08-07 01:41:40.636965,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_15.csv; reconcile=Matched
+AUD-001243,S-2025-0202,2025-08-16 01:41:40.636965,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_14.csv; reconcile=Matched
+AUD-000607,S-2025-0203,2025-04-13 15:41:41.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000608,S-2025-0203,2025-04-13 23:19:51.776415,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000609,S-2025-0203,2025-04-14 00:28:58.215796,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001244,S-2025-0203,2025-04-18 00:28:58.215796,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_12.csv; reconcile=Matched
+AUD-000989,S-2025-0203,2025-04-29 00:28:58.215796,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB56683155
+AUD-000990,S-2025-0203,2025-05-02 00:28:58.215796,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-64.4 C
+AUD-000610,S-2025-0204,2025-12-02 06:00:26.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000611,S-2025-0204,2025-12-02 08:11:45.185661,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000612,S-2025-0204,2025-12-02 08:23:45.185661,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001246,S-2025-0204,2025-12-24 08:23:45.185661,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_07.csv; reconcile=Matched
+AUD-001245,S-2025-0204,2026-01-12 08:23:45.185661,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_12.csv; reconcile=Matched
+AUD-000613,S-2025-0205,2025-05-16 19:08:02.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000614,S-2025-0205,2025-05-17 07:37:29.187128,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000615,S-2025-0205,2025-05-17 08:18:43.031986,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000991,S-2025-0205,2025-05-27 08:18:43.031986,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB18915562
+AUD-000992,S-2025-0205,2025-06-01 08:18:43.031986,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-64.0 C
+AUD-001247,S-2025-0205,2025-06-04 08:18:43.031986,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_03.csv; reconcile=Matched
+AUD-001248,S-2025-0205,2025-06-29 10:18:43.031986,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_03.csv; reconcile=Duplicate result
+AUD-000616,S-2025-0206,2025-08-16 18:45:45.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000617,S-2025-0206,2025-08-16 20:24:28.475867,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000618,S-2025-0206,2025-08-16 22:22:53.220472,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000619,S-2025-0207,2025-08-20 06:59:26.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000620,S-2025-0207,2025-08-20 09:32:01.324229,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000621,S-2025-0207,2025-08-20 11:37:51.089715,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000993,S-2025-0207,2025-08-26 11:37:51.089715,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB62749843
+AUD-000994,S-2025-0207,2025-08-30 11:37:51.089715,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-53.0 C
+AUD-001249,S-2025-0207,2025-09-07 11:37:51.089715,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_03.csv; reconcile=Matched
+AUD-000622,S-2025-0208,2025-12-13 23:17:17.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000623,S-2025-0208,2025-12-14 01:46:59.674722,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000624,S-2025-0208,2025-12-14 03:38:47.782647,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000995,S-2025-0208,2025-12-25 03:38:47.782647,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB83788081
+AUD-000996,S-2025-0208,2025-12-29 03:38:47.782647,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-71.7 C
+AUD-001250,S-2025-0208,2026-01-24 03:38:47.782647,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_15.csv; reconcile=Matched
+AUD-000625,S-2025-0209,2025-08-05 15:31:31.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000626,S-2025-0209,2025-08-06 07:35:18.612556,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000627,S-2025-0209,2025-08-06 08:22:17.891668,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000997,S-2025-0209,2025-08-14 08:22:17.891668,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB26003301
+AUD-001251,S-2025-0209,2025-08-16 08:22:17.891668,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_02.csv; reconcile=Matched
+AUD-000998,S-2025-0209,2025-08-19 08:22:17.891668,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-74.0 C
+AUD-000628,S-2025-0210,2025-02-21 19:15:31.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000629,S-2025-0210,2025-02-21 22:27:18.038592,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000630,S-2025-0210,2025-02-21 23:21:49.585887,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000631,S-2025-0211,2025-12-13 03:42:44.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000632,S-2025-0211,2025-12-13 07:18:37.742328,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000633,S-2025-0211,2025-12-13 09:02:58.564995,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001252,S-2025-0211,2025-12-17 11:02:58.564995,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_13.csv; reconcile=Duplicate result
+AUD-000999,S-2025-0211,2025-12-18 09:02:58.564995,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB28153894
+AUD-001000,S-2025-0211,2025-12-21 09:02:58.564995,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-9.5 C
+AUD-000634,S-2025-0212,2025-06-12 06:39:10.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000635,S-2025-0212,2025-06-12 19:22:48.167062,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000636,S-2025-0212,2025-06-12 20:47:15.843951,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001255,S-2025-0212,2025-07-06 20:47:15.843951,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_15.csv; reconcile=Matched
+AUD-001253,S-2025-0212,2025-07-31 20:47:15.843951,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_12.csv; reconcile=Matched
+AUD-001254,S-2025-0212,2025-07-31 20:47:15.843951,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_05.csv; reconcile=Matched
+AUD-000637,S-2025-0213,2025-04-14 04:15:27.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000638,S-2025-0213,2025-04-14 10:29:10.961580,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000639,S-2025-0213,2025-04-14 11:50:14.529176,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001001,S-2025-0213,2025-05-18 11:50:14.529176,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB45637056
+AUD-001002,S-2025-0213,2025-05-19 11:50:14.529176,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-73.2 C
+AUD-001256,S-2025-0213,2025-05-31 11:50:14.529176,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_06.csv; reconcile=Matched
+AUD-000640,S-2025-0214,2025-10-29 14:06:50.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000641,S-2025-0214,2025-10-29 15:55:19.044955,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000642,S-2025-0214,2025-10-29 16:11:11.793635,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001003,S-2025-0214,2025-11-11 16:11:11.793635,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB66616763
+AUD-001004,S-2025-0214,2025-11-12 16:11:11.793635,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-73.9 C
+AUD-000643,S-2025-0215,2025-02-09 09:46:54.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000644,S-2025-0215,2025-02-09 16:12:52.884665,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000645,S-2025-0215,2025-02-09 17:57:52.350688,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001257,S-2025-0215,2025-03-05 17:57:52.350688,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_04.csv; reconcile=Matched
+AUD-001005,S-2025-0215,2025-03-14 17:57:52.350688,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB56969843
+AUD-001006,S-2025-0215,2025-03-19 17:57:52.350688,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-29.0 C
+AUD-001258,S-2025-0215,2025-03-31 19:57:52.350688,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_13.csv; reconcile=Duplicate result
+AUD-000646,S-2025-0216,2025-05-14 23:26:09.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000647,S-2025-0216,2025-05-15 05:01:12.116212,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000648,S-2025-0216,2025-05-15 06:27:08.182721,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001260,S-2025-0216,2025-05-20 06:27:08.182721,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_07.csv; reconcile=Matched
+AUD-001259,S-2025-0216,2025-05-31 06:27:08.182721,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_09.csv; reconcile=Matched
+AUD-001007,S-2025-0216,2025-06-17 06:27:08.182721,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB10806303
+AUD-001008,S-2025-0216,2025-06-21 06:27:08.182721,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-74.5 C
+AUD-000649,S-2025-0217,2025-08-23 21:04:10.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000650,S-2025-0217,2025-08-24 01:17:36.032315,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000651,S-2025-0217,2025-08-24 02:49:16.977435,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001009,S-2025-0217,2025-09-07 02:49:16.977435,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB29811796
+AUD-001010,S-2025-0217,2025-09-10 02:49:16.977435,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-53.5 C
+AUD-000652,S-2025-0218,2025-10-16 21:02:09.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000653,S-2025-0218,2025-10-17 00:46:46.297389,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000654,S-2025-0218,2025-10-17 02:52:32.060569,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001011,S-2025-0218,2025-11-11 02:52:32.060569,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB74641568
+AUD-001012,S-2025-0218,2025-11-12 02:52:32.060569,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-15.5 C
+AUD-001261,S-2025-0218,2025-11-30 02:52:32.060569,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_05.csv; reconcile=Matched
+AUD-000655,S-2025-0219,2025-05-20 20:39:49.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000656,S-2025-0219,2025-05-20 22:32:50.236347,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000657,S-2025-0219,2025-05-21 00:08:53.201965,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001264,S-2025-0219,2025-05-29 00:08:53.201965,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_07.csv; reconcile=Matched
+AUD-001013,S-2025-0219,2025-06-03 00:08:53.201965,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB74448996
+AUD-001014,S-2025-0219,2025-06-07 00:08:53.201965,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-49.0 C
+AUD-001262,S-2025-0219,2025-07-02 00:08:53.201965,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_04.csv; reconcile=Matched
+AUD-001263,S-2025-0219,2025-07-02 02:08:53.201965,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_02.csv; reconcile=Duplicate result
+AUD-000658,S-2025-0220,2025-07-18 05:55:05.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000659,S-2025-0220,2025-07-18 17:11:22.683474,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000660,S-2025-0220,2025-07-18 17:25:19.236282,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001015,S-2025-0220,2025-07-22 17:25:19.236282,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB99609835
+AUD-001016,S-2025-0220,2025-07-25 17:25:19.236282,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-70.6 C
+AUD-001265,S-2025-0220,2025-09-03 17:25:19.236282,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_13.csv; reconcile=Matched
+AUD-000661,S-2025-0221,2025-09-01 14:20:14.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000662,S-2025-0221,2025-09-01 16:26:30.957301,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000663,S-2025-0221,2025-09-01 18:55:05.098332,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000664,S-2025-0222,2025-03-03 11:48:53.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000665,S-2025-0222,2025-03-03 14:55:32.254097,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000666,S-2025-0222,2025-03-03 17:07:25.581984,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001266,S-2025-0222,2025-03-19 17:07:25.581984,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_06.csv; reconcile=Matched
+AUD-000667,S-2025-0223,2025-01-13 20:49:20.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000668,S-2025-0223,2025-01-13 22:28:16.264192,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000669,S-2025-0223,2025-01-14 00:53:02.852106,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001017,S-2025-0223,2025-01-21 00:53:02.852106,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB60863329
+AUD-001018,S-2025-0223,2025-01-24 00:53:02.852106,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-4.0 C
+AUD-001267,S-2025-0223,2025-02-22 00:53:02.852106,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_01.csv; reconcile=Matched
+AUD-000670,S-2025-0224,2025-01-15 13:49:04.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000671,S-2025-0224,2025-01-15 15:41:41.579553,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000672,S-2025-0224,2025-01-15 16:41:05.065663,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000673,S-2025-0225,2025-10-22 15:40:07.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000674,S-2025-0225,2025-10-22 19:03:31.268070,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000675,S-2025-0225,2025-10-22 20:16:07.399308,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000676,S-2025-0226,2025-04-03 19:29:35.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000677,S-2025-0226,2025-04-04 10:11:03.782561,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000678,S-2025-0226,2025-04-04 12:26:50.599194,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001019,S-2025-0226,2025-05-08 12:26:50.599194,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB49198395
+AUD-001020,S-2025-0226,2025-05-09 12:26:50.599194,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-63.5 C
+AUD-000679,S-2025-0227,2025-01-17 09:58:36.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000680,S-2025-0227,2025-01-17 22:07:37.676364,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000681,S-2025-0227,2025-01-17 23:16:16.070064,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001268,S-2025-0227,2025-02-05 23:16:16.070064,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_08.csv; reconcile=Matched
+AUD-001270,S-2025-0227,2025-02-08 23:16:16.070064,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_14.csv; reconcile=Matched
+AUD-001021,S-2025-0227,2025-02-09 23:16:16.070064,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB53202789
+AUD-001022,S-2025-0227,2025-02-13 23:16:16.070064,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-55.6 C
+AUD-001269,S-2025-0227,2025-03-10 23:16:16.070064,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_03.csv; reconcile=Matched
+AUD-000682,S-2025-0228,2025-01-14 13:38:15.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000683,S-2025-0228,2025-01-14 18:44:07.180812,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000684,S-2025-0228,2025-01-14 20:00:43.123903,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001271,S-2025-0228,2025-01-28 20:00:43.123903,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GM-CSF from assay_batch_11.csv; reconcile=Matched
+AUD-001023,S-2025-0228,2025-02-11 20:00:43.123903,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB13754442
+AUD-001024,S-2025-0228,2025-02-12 20:00:43.123903,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-57.3 C
+AUD-000685,S-2025-0229,2025-08-19 06:48:18.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000686,S-2025-0229,2025-08-19 10:06:47.119588,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000687,S-2025-0229,2025-08-19 11:37:35.156394,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000688,S-2025-0230,2025-07-23 12:56:45.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000689,S-2025-0230,2025-07-23 15:52:28.387878,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000690,S-2025-0230,2025-07-23 16:23:22.023368,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001272,S-2025-0230,2025-08-09 16:23:22.023368,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_11.csv; reconcile=Matched
+AUD-001025,S-2025-0230,2025-08-21 16:23:22.023368,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB77815049
+AUD-001273,S-2025-0230,2025-08-22 16:23:22.023368,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_11.csv; reconcile=Matched
+AUD-001026,S-2025-0230,2025-08-24 16:23:22.023368,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-49.3 C
+AUD-000691,S-2025-0231,2025-05-01 09:06:55.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000692,S-2025-0231,2025-05-01 23:06:26.581797,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000693,S-2025-0231,2025-05-01 23:55:31.144410,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000694,S-2025-0232,2025-05-29 11:16:27.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000695,S-2025-0232,2025-05-29 13:50:39.648165,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000696,S-2025-0232,2025-05-29 15:19:26.613654,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001274,S-2025-0232,2025-06-02 15:19:26.613654,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_06.csv; reconcile=Matched
+AUD-001027,S-2025-0232,2025-06-11 15:19:26.613654,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB26126918
+AUD-001028,S-2025-0232,2025-06-13 15:19:26.613654,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-71.3 C
+AUD-001275,S-2025-0232,2025-07-16 15:19:26.613654,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_03.csv; reconcile=Matched
+AUD-000697,S-2025-0233,2025-11-21 05:39:33.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000698,S-2025-0233,2025-11-21 10:16:54.373349,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000699,S-2025-0233,2025-11-21 11:11:45.384173,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001276,S-2025-0233,2025-12-06 11:11:45.384173,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_13.csv; reconcile=Matched
+AUD-001029,S-2025-0233,2025-12-11 11:11:45.384173,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB84537501
+AUD-001030,S-2025-0233,2025-12-15 11:11:45.384173,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-69.2 C
+AUD-001277,S-2025-0233,2026-01-03 11:11:45.384173,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_03.csv; reconcile=Matched
+AUD-000700,S-2025-0234,2025-06-24 13:38:46.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000701,S-2025-0234,2025-06-25 07:15:02.505501,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000702,S-2025-0234,2025-06-25 08:58:35.557372,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001031,S-2025-0234,2025-07-13 08:58:35.557372,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB22218985
+AUD-001032,S-2025-0234,2025-07-18 08:58:35.557372,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-73.2 C
+AUD-001278,S-2025-0234,2025-07-23 08:58:35.557372,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_01.csv; reconcile=Failed QC
+AUD-000703,S-2025-0235,2025-08-07 21:31:46.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000704,S-2025-0235,2025-08-07 23:48:24.216704,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000705,S-2025-0235,2025-08-08 02:14:32.784446,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001279,S-2025-0235,2025-08-18 02:14:32.784446,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_03.csv; reconcile=Failed QC
+AUD-001033,S-2025-0235,2025-09-05 02:14:32.784446,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB72569333
+AUD-001034,S-2025-0235,2025-09-09 02:14:32.784446,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-63.8 C
+AUD-000706,S-2025-0236,2025-03-20 06:32:19.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000707,S-2025-0236,2025-03-20 08:42:32.087920,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000708,S-2025-0236,2025-03-20 10:47:15.995228,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001035,S-2025-0236,2025-04-23 10:47:15.995228,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB15260884
+AUD-000709,S-2025-0237,2025-11-18 22:44:27.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000710,S-2025-0237,2025-11-19 00:55:33.253477,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000711,S-2025-0237,2025-11-19 02:01:53.572452,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001036,S-2025-0237,2025-11-26 02:01:53.572452,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB43252393
+AUD-001037,S-2025-0237,2025-11-27 02:01:53.572452,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-72.4 C
+AUD-001280,S-2025-0237,2025-12-02 02:01:53.572452,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_12.csv; reconcile=Matched
+AUD-000712,S-2025-0238,2025-05-26 07:56:37.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000713,S-2025-0238,2025-05-26 16:48:12.515897,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000714,S-2025-0238,2025-05-26 18:07:19.523951,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000715,S-2025-0239,2025-07-18 02:12:34.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000716,S-2025-0239,2025-07-18 05:14:14.605633,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000717,S-2025-0239,2025-07-18 06:47:55.899835,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000718,S-2025-0240,2025-11-01 18:34:04.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000719,S-2025-0240,2025-11-01 20:46:28.068818,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000720,S-2025-0240,2025-11-01 22:51:27.548625,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000721,S-2025-0241,2025-02-15 22:30:14.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000722,S-2025-0241,2025-02-16 00:16:48.807721,Sample processed,Lab Tech 02,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000723,S-2025-0241,2025-02-16 02:07:23.635896,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001281,S-2025-0241,2025-03-05 02:07:23.635896,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_14.csv; reconcile=Matched
+AUD-001282,S-2025-0241,2025-03-05 02:07:23.635896,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_04.csv; reconcile=Matched
+AUD-000724,S-2025-0242,2025-10-03 10:17:53.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000725,S-2025-0242,2025-10-03 17:59:36.123759,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000726,S-2025-0242,2025-10-03 19:28:30.913949,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000727,S-2025-0243,2025-01-12 13:48:33.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000728,S-2025-0243,2025-01-12 17:00:21.950016,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000729,S-2025-0243,2025-01-12 18:45:50.964545,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000730,S-2025-0244,2025-02-24 18:48:46.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000731,S-2025-0244,2025-02-25 05:29:12.139392,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000732,S-2025-0244,2025-02-25 06:56:30.255919,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001038,S-2025-0244,2025-02-27 06:56:30.255919,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB61732715
+AUD-000733,S-2025-0245,2025-04-05 07:38:41.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000734,S-2025-0245,2025-04-05 10:52:36.414795,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000735,S-2025-0245,2025-04-05 12:39:26.984845,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001039,S-2025-0245,2025-05-04 12:39:26.984845,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=WorldCourier; AWB=AWB29734457
+AUD-001040,S-2025-0245,2025-05-05 12:39:26.984845,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-50.3 C
+AUD-001283,S-2025-0245,2025-05-05 12:39:26.984845,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_11.csv; reconcile=Matched
+AUD-000736,S-2025-0246,2025-09-19 02:12:31.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000737,S-2025-0246,2025-09-19 06:52:04.997801,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000738,S-2025-0246,2025-09-19 08:25:30.207088,Sample stored,Lab Tech 02,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001284,S-2025-0246,2025-10-24 08:25:30.207088,Biomarker result imported,Data Coordinator,Received Lab,Result imported,GRO-alpha from assay_batch_10.csv; reconcile=Matched
+AUD-000739,S-2025-0247,2025-02-20 01:33:13.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000740,S-2025-0247,2025-02-20 16:41:36.499279,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000741,S-2025-0247,2025-02-20 17:33:53.346342,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000742,S-2025-0248,2025-04-04 05:24:39.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000743,S-2025-0248,2025-04-04 08:23:58.097014,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000744,S-2025-0248,2025-04-04 10:55:10.216163,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000745,S-2025-0249,2025-07-28 10:51:54.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000746,S-2025-0249,2025-07-28 12:26:09.642558,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000747,S-2025-0249,2025-07-28 13:54:56.417463,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000748,S-2025-0250,2025-02-25 22:50:55.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000749,S-2025-0250,2025-02-26 00:57:28.900177,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000750,S-2025-0250,2025-02-26 02:20:07.064881,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000751,S-2025-0251,2025-03-06 22:11:55.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000752,S-2025-0251,2025-03-07 01:11:54.744165,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000753,S-2025-0251,2025-03-07 04:12:29.897620,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001286,S-2025-0251,2025-03-22 04:12:29.897620,Biomarker result imported,Data Coordinator,Received Lab,Result imported,TNF-alpha from assay_batch_01.csv; reconcile=Matched
+AUD-001285,S-2025-0251,2025-03-26 04:12:29.897620,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_03.csv; reconcile=Matched
+AUD-001041,S-2025-0251,2025-03-28 04:12:29.897620,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB14514827
+AUD-001042,S-2025-0251,2025-04-01 04:12:29.897620,Shipment received,Receiving Lab,Shipped,Received - temperature review,Cold chain=Excursion; max temp=-4.4 C
+AUD-000754,S-2025-0252,2025-10-22 22:39:55.000000,Sample collected,Lab Tech 01,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000755,S-2025-0252,2025-10-23 02:13:13.620799,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000756,S-2025-0252,2025-10-23 04:04:08.258157,Sample stored,Priya S.,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000757,S-2025-0253,2025-04-24 09:52:35.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000758,S-2025-0253,2025-04-24 15:04:29.370734,Sample processed,Data Coordinator,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000759,S-2025-0253,2025-04-24 17:51:04.011962,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001287,S-2025-0253,2025-05-06 17:51:04.011962,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_12.csv; reconcile=Matched
+AUD-001288,S-2025-0253,2025-05-08 17:51:04.011962,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_08.csv; reconcile=Matched
+AUD-001289,S-2025-0253,2025-05-16 17:51:04.011962,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_09.csv; reconcile=Matched
+AUD-001290,S-2025-0253,2025-06-16 17:51:04.011962,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_13.csv; reconcile=Matched
+AUD-000760,S-2025-0254,2025-04-01 08:02:06.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000761,S-2025-0254,2025-04-01 10:33:40.158820,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000762,S-2025-0254,2025-04-01 12:39:08.022150,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000763,S-2025-0255,2025-02-18 19:55:23.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000764,S-2025-0255,2025-02-19 06:35:00.556849,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000765,S-2025-0255,2025-02-19 07:59:33.913264,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001043,S-2025-0255,2025-03-17 07:59:33.913264,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=DHL Medical Express; AWB=AWB38946010
+AUD-001044,S-2025-0255,2025-03-19 07:59:33.913264,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-66.0 C
+AUD-001291,S-2025-0255,2025-03-19 07:59:33.913264,Biomarker result imported,Data Coordinator,Received Lab,Result imported,VEGF-A from assay_batch_08.csv; reconcile=Matched
+AUD-000766,S-2025-0256,2025-06-05 12:45:42.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000767,S-2025-0256,2025-06-05 16:44:26.074832,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000768,S-2025-0256,2025-06-05 18:04:24.448154,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001294,S-2025-0256,2025-06-13 18:04:24.448154,Biomarker result imported,Data Coordinator,Received Lab,Result imported,SDF-1 from assay_batch_14.csv; reconcile=Matched
+AUD-001293,S-2025-0256,2025-06-25 18:04:24.448154,Biomarker result imported,Data Coordinator,Received Lab,Result imported,G-CSF from assay_batch_01.csv; reconcile=Matched
+AUD-001292,S-2025-0256,2025-06-30 18:04:24.448154,Biomarker result imported,Data Coordinator,Received Lab,Result imported,EGF from assay_batch_11.csv; reconcile=Matched
+AUD-001045,S-2025-0256,2025-07-05 18:04:24.448154,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB59367625
+AUD-001046,S-2025-0256,2025-07-08 18:04:24.448154,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-72.8 C
+AUD-000769,S-2025-0257,2025-08-17 12:51:18.000000,Sample collected,Biobank Lead,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000770,S-2025-0257,2025-08-17 16:53:29.580062,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000771,S-2025-0257,2025-08-17 19:17:16.949932,Sample stored,Lab Tech 01,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-000772,S-2025-0258,2025-07-10 05:55:11.000000,Sample collected,Lab Tech 02,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000773,S-2025-0258,2025-07-10 08:36:52.052560,Sample processed,Biobank Lead,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000774,S-2025-0258,2025-07-10 10:09:14.132424,Sample stored,Data Coordinator,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001295,S-2025-0258,2025-08-20 10:09:14.132424,Biomarker result imported,Data Coordinator,Received Lab,Result imported,IL-6 from assay_batch_13.csv; reconcile=Matched
+AUD-000775,S-2025-0259,2025-04-08 18:08:06.000000,Sample collected,Priya S.,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000776,S-2025-0259,2025-04-08 21:40:02.643442,Sample processed,Lab Tech 01,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000777,S-2025-0259,2025-04-08 23:36:24.804373,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
+AUD-001047,S-2025-0259,2025-05-06 23:36:24.804373,Shipment dispatched,Logistics Coordinator,Stored,Shipped,Courier=BlueDart Cold Chain; AWB=AWB99685472
+AUD-001048,S-2025-0259,2025-05-09 23:36:24.804373,Shipment received,Receiving Lab,Shipped,Delivered,Cold chain=Within range; max temp=-61.8 C
+AUD-000778,S-2025-0260,2025-01-21 06:07:47.000000,Sample collected,Data Coordinator,Created,Collected,Auto-generated synthetic traceability event.
+AUD-000779,S-2025-0260,2025-01-21 08:29:37.904395,Sample processed,Priya S.,Collected,Processed,Auto-generated synthetic traceability event.
+AUD-000780,S-2025-0260,2025-01-21 10:24:41.005980,Sample stored,Biobank Lead,Processed,Stored,Auto-generated synthetic traceability event.
